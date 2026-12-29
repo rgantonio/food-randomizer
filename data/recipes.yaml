@@ -1,5 +1,8 @@
 # One entry per dish. Copy a block to add another.
 # Required: name, ingredients, steps. Everything else can be left out.
+# To remember where a recipe comes from, add a source. It can be a link or plain text:
+#   source: https://example.com/chicken-adobo
+#   source: Mom's cookbook, page 12
 # Put quotes around any text that contains ": " or " #".
 # These recipes are examples. Replace them with your own.
 
