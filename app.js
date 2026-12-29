@@ -1,7 +1,13 @@
 import { load } from "./vendor/js-yaml.js";
-import { LISTS, REEL_STOP, buildReel, findProblems, pick } from "./picker.js";
+import { LISTS, REEL_STOP, buildReel, findProblems, pick, sortByName } from "./picker.js";
 
-const TITLES = { out: "Eating out", cook: "Cooking at home" };
+// The screens behind the four boxes. The names are also the colors in style.css.
+const SCREENS = {
+  out: { title: "Eating out", list: "out", random: true },
+  cook: { title: "Cooking at home", list: "cook", random: true },
+  restaurants: { title: "Our restaurants", list: "out", random: false },
+  recipes: { title: "Our recipes", list: "cook", random: false },
+};
 const REELS = [
   { names: 18, time: 1800 },
   { names: 25, time: 2400 },
@@ -40,11 +46,11 @@ async function readList(kind) {
   }
 }
 
-/* Changing between screens. The address ends in #out or #cook, so the phone's back button works. */
+/* Changing between screens. The address ends in the screen's name, such as #out, so the phone's back button works. */
 
 function currentKind() {
   const kind = location.hash.slice(1);
-  return kind in LISTS ? kind : null;
+  return Object.hasOwn(SCREENS, kind) ? kind : null;
 }
 
 async function showScreen() {
@@ -63,32 +69,44 @@ async function showScreen() {
 
   const previous = document.body.dataset.theme;
   document.body.dataset.theme = kind ?? "menu";
-  document.title = kind ? `${TITLES[kind]} · What should we eat?` : "What should we eat?";
+  const screen = SCREENS[kind];
+  document.title = kind ? `${screen.title} · What should we eat?` : "What should we eat?";
   $("menu").hidden = kind !== null;
-  $("draw").hidden = kind === null;
+  $("inner").hidden = kind === null;
   scrollTo(0, 0);
   if (!kind) {
     document.querySelector(`[data-kind="${previous}"]`)?.focus({ preventScroll: true });
     return;
   }
 
-  $("title").textContent = TITLES[kind];
+  $("title").textContent = screen.title;
   $("title").focus({ preventScroll: true });
-  $("scene-out").toggleAttribute("hidden", kind !== "out");
-  $("scene-cook").toggleAttribute("hidden", kind !== "cook");
+  for (const name in SCREENS) $(`scene-${name}`).toggleAttribute("hidden", name !== kind);
   $("game").hidden = true;
+  $("browse").hidden = true;
   $("problem").hidden = true;
   shown = [];
 
-  const { entries, problems } = await readList(kind);
+  const { entries, problems } = await readList(screen.list);
   if (thisTurn !== turn) return;
   if (problems.length > 0) {
-    showProblems(LISTS[kind].file, problems);
+    showProblems(LISTS[screen.list].file, problems);
+    return;
+  }
+  if (!screen.random) {
+    showAll(entries);
     return;
   }
   items = entries;
   $("game").hidden = false;
   spin();
+}
+
+/** Shows the whole list, for looking something up without the randomizer. */
+function showAll(entries) {
+  $("count").textContent = `${entries.length} in total, from A to Z. Tap one for details.`;
+  $("all").replaceChildren(...sortByName(entries).map(makeOption));
+  $("browse").hidden = false;
 }
 
 function showProblems(file, problems) {
@@ -179,7 +197,9 @@ async function spin() {
       }
       if (thisTurn !== turn) return;
       frame.classList.add("stopped");
-      $("options").append(makeOption(picked[i]));
+      const option = makeOption(picked[i]);
+      option.name = "option"; // opening one of the three closes the others
+      $("options").append(option);
     }),
   );
   if (thisTurn !== turn) return;
@@ -219,7 +239,6 @@ function make(tag, text) {
 function makeOption(item) {
   const option = make("details");
   option.className = "option";
-  option.name = "option"; // opening one closes the others
 
   const summary = make("summary");
   const label = make("span");

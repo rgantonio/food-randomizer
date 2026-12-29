@@ -1,6 +1,6 @@
 # Food randomizer
 
-A small website that suggests three things to eat. Choose "Eat out" or "Cook", let the slot machine spin, and pick one of the three.
+A small website that suggests three things to eat. Choose "Eat out" or "Cook", let the slot machine spin, and pick one of the three. To look something up yourself, open "Restaurants" or "Recipes" below them for the full list.
 
 Site: https://rgantonio.github.io/food-randomizer/ (works once GitHub Pages is turned on, see below)
 
