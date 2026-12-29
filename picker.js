@@ -74,6 +74,13 @@ export function pick(items, count = 3, onScreen = [], random = Math.random) {
   return shuffle(picked, random);
 }
 
+/** Returns a copy in alphabetical order. Capital letters and accents do not matter. */
+export function sortByName(items) {
+  return [...items].sort((a, b) =>
+    String(a.name).localeCompare(String(b.name), "en", { sensitivity: "base", numeric: true }),
+  );
+}
+
 /** The position in a reel where the picked name sits. The reel stops here. */
 export const REEL_STOP = 1;
 

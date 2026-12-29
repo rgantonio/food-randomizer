@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { load } from "../vendor/js-yaml.js";
-import { LISTS, REEL_STOP, buildReel, findProblems, pick } from "../picker.js";
+import { LISTS, REEL_STOP, buildReel, findProblems, pick, sortByName } from "../picker.js";
 
 const items = (n) => Array.from({ length: n }, (_, i) => ({ name: `Item ${i}` }));
 
@@ -61,6 +61,13 @@ test("a reel starts on the old name and stops on the picked one", () => {
     assert.equal(reel[REEL_STOP], "A");
     assert.equal(reel[18], "?");
   }
+});
+
+test("the full list is sorted by name and keeps every entry", () => {
+  const list = ["pizza", "Éclair", 1890, "Adobo", "Zucchini"].map((name) => ({ name }));
+  const sorted = sortByName(list).map((item) => item.name);
+  assert.deepEqual(sorted, [1890, "Adobo", "Éclair", "pizza", "Zucchini"]);
+  assert.equal(list[0].name, "pizza"); // the original order is untouched
 });
 
 for (const [kind, rules] of Object.entries(LISTS)) {

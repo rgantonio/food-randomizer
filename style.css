@@ -30,6 +30,20 @@
   --deep: #2c5379;
   --ink: #1f3347;
 }
+[data-theme="restaurants"] {
+  --page: #fde9d2;
+  --soft: #f9d8b4;
+  --main: #f3bd85;
+  --deep: #7d4511;
+  --ink: #3f2a14;
+}
+[data-theme="recipes"] {
+  --page: #eae2f6;
+  --soft: #d9ccee;
+  --main: #bfa9e0;
+  --deep: #553a80;
+  --ink: #2e2345;
+}
 
 * { box-sizing: border-box; }
 [hidden] { display: none !important; }
@@ -121,8 +135,21 @@ button {
   }
 }
 
-/* Choice screen */
-#draw { position: relative; }
+.or {
+  margin: 1.75rem 0 1rem;
+  text-align: center;
+}
+/* The two list boxes stay side by side, so they look like a second choice. */
+.choices.small { grid-template-columns: 1fr 1fr; }
+.small .choice {
+  padding: 1rem 0.5rem 0.9rem;
+  border-radius: 1.4rem;
+  font-size: 1.15rem;
+}
+.small .choice svg { width: min(82%, 11rem); }
+
+/* The screens behind the four boxes */
+#inner { position: relative; }
 .back {
   display: inline-flex;
   align-items: center;
@@ -393,6 +420,7 @@ button {
 .arrive { animation: arrive 0.7s cubic-bezier(0.2, 0.9, 0.3, 1.25) backwards; }
 .late { animation-delay: 0.12s; }
 .later { animation-delay: 0.24s; }
+.drop { animation: drop 0.6s var(--delay) cubic-bezier(0.3, 0, 0.4, 1) backwards; }
 .hop { animation: hop 0.9s var(--delay) ease-in-out 1 both; }
 
 @keyframes blink { 50% { opacity: 1; box-shadow: 0 0 8px 2px var(--card); } }
@@ -411,6 +439,12 @@ button {
 @keyframes glow { 50% { opacity: 0.45; } }
 @keyframes flicker { 50% { transform: scaleY(0.8); } }
 @keyframes arrive { from { opacity: 0; transform: translateY(40px); } }
+@keyframes drop {
+  0% { opacity: 0; transform: translateY(-70px); }
+  60% { opacity: 1; transform: translateY(0); }
+  78% { transform: translateY(-9px); }
+  100% { transform: none; }
+}
 /* The ingredients start in the pot and jump out to their places. */
 @keyframes hop {
   0% { opacity: 0; transform: translate(var(--dx), -60px) scale(0.5); }
@@ -423,8 +457,8 @@ button {
 @media (min-width: 38rem) {
   main { padding-inline: 2rem; }
   .choices { grid-template-columns: 1fr 1fr; }
-  .choice { padding-block: 2rem 1.5rem; }
-  .choice svg { max-height: none; }
+  .choices:not(.small) .choice { padding-block: 2rem 1.5rem; }
+  .choices:not(.small) .choice svg { max-height: none; }
   .scene { width: 80%; margin-inline: auto; }
   .machine { --cell: 5rem; --peek: 1.75rem; }
 }
