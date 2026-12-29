@@ -3,21 +3,14 @@
 # Put quotes around any text that contains ": " or " #".
 # These restaurants are made-up examples. Replace them with your own.
 
-- name: Example Ramen House
-  cuisine: Japanese
+- name: Manhattan Burger
+  cuisine: Burger
   favorites:
-    - Tonkotsu ramen
-    - Pork gyoza
-  maps: https://maps.google.com/?q=ramen
-  website: https://example.com
-  notes: Cash only. The queue is short before 18:00.
-
-- name: Example Pizzeria
-  cuisine: Italian
-  favorites:
-    - Margherita
-    - Tiramisu
-  maps: https://maps.google.com/?q=pizzeria
+    - Gotham Burger
+    - Sweet Potato Fries
+  maps: https://maps.app.goo.gl/6WhHjJv73kNGAAqk7
+  website: https://www.manhattns.com/location/tiense-st-leuven
+  notes: Go to place when in doubt. Actually nice soft and buttery bread.
 
 - name: Example Taqueria
   cuisine: Mexican
