@@ -1,0 +1,46 @@
+# One entry per restaurant. Copy a block to add another.
+# Required: name, cuisine. Everything else can be left out.
+# Put quotes around any text that contains ": " or " #".
+# These restaurants are made-up examples. Replace them with your own.
+
+- name: Example Ramen House
+  cuisine: Japanese
+  favorites:
+    - Tonkotsu ramen
+    - Pork gyoza
+  maps: https://maps.google.com/?q=ramen
+  website: https://example.com
+  notes: Cash only. The queue is short before 18:00.
+
+- name: Example Pizzeria
+  cuisine: Italian
+  favorites:
+    - Margherita
+    - Tiramisu
+  maps: https://maps.google.com/?q=pizzeria
+
+- name: Example Taqueria
+  cuisine: Mexican
+  favorites:
+    - Tacos al pastor
+    - Churros
+
+- name: Example Curry Corner
+  cuisine: Indian
+  favorites:
+    - Butter chicken
+    - Garlic naan
+
+- name: Example Bistro
+  cuisine: French
+  favorites:
+    - Steak frites
+
+- name: Example Thai Kitchen
+  cuisine: Thai
+  favorites:
+    - Pad thai
+    - Mango sticky rice
+
+- name: Example Burger Bar
+  cuisine: American
