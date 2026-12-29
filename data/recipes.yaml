@@ -1,0 +1,106 @@
+# One entry per dish. Copy a block to add another.
+# Required: name, ingredients, steps. Everything else can be left out.
+# Put quotes around any text that contains ": " or " #".
+# These recipes are examples. Replace them with your own.
+
+- name: Chicken adobo
+  cuisine: Filipino
+  servings: 2
+  minutes: 50
+  ingredients:
+    - 500 g chicken thighs
+    - 60 ml soy sauce
+    - 60 ml vinegar
+    - 4 cloves garlic, crushed
+    - 2 bay leaves
+    - 1 tsp whole peppercorns
+    - 120 ml water
+    - 1 tbsp cooking oil
+  steps:
+    - Brown the chicken in the oil, then add the garlic for one minute.
+    - Add the soy sauce, water, bay leaves and peppercorns.
+    - Pour in the vinegar and let it boil for two minutes without stirring.
+    - Cover and simmer for 30 minutes, until the chicken is cooked through.
+    - Uncover and reduce the sauce until it coats the chicken.
+  notes: Tastes better the next day.
+
+- name: Tomato basil pasta
+  cuisine: Italian
+  servings: 2
+  minutes: 25
+  ingredients:
+    - 200 g spaghetti
+    - 400 g canned tomatoes
+    - 2 cloves garlic, sliced
+    - 2 tbsp olive oil
+    - A handful of basil
+    - Parmesan, to serve
+  steps:
+    - Warm the garlic in the oil until it smells sweet.
+    - Add the tomatoes and simmer for 15 minutes. Season with salt.
+    - Cook the spaghetti, and keep a cup of the cooking water.
+    - Toss the pasta in the sauce with a splash of the water.
+    - Finish with basil and parmesan.
+
+- name: Egg fried rice
+  cuisine: Chinese
+  servings: 2
+  minutes: 15
+  ingredients:
+    - 400 g cold cooked rice
+    - 3 eggs, beaten
+    - 3 spring onions, sliced
+    - 100 g frozen peas
+    - 2 tbsp soy sauce
+    - 2 tbsp cooking oil
+  steps:
+    - Scramble the eggs in half of the oil and set them aside.
+    - Fry the peas in the rest of the oil for two minutes.
+    - Add the rice and fry on high heat until it is steaming hot.
+    - Stir in the soy sauce, eggs and spring onions.
+
+- name: Vegetable omelette
+  servings: 2
+  minutes: 15
+  ingredients:
+    - 5 eggs
+    - 1 bell pepper, diced
+    - A handful of spinach
+    - 50 g grated cheese
+    - 1 tbsp butter
+  steps:
+    - Soften the pepper in the butter, then wilt the spinach.
+    - Pour in the beaten eggs and cook on low heat until set.
+    - Add the cheese, fold in half and serve.
+
+- name: Chickpea curry
+  cuisine: Indian
+  servings: 3
+  minutes: 35
+  ingredients:
+    - 400 g canned chickpeas, drained
+    - 400 ml coconut milk
+    - 200 g canned tomatoes
+    - 1 onion, chopped
+    - 2 tbsp curry powder
+    - 1 tbsp cooking oil
+  steps:
+    - Soften the onion in the oil for eight minutes.
+    - Stir in the curry powder for one minute.
+    - Add the tomatoes, coconut milk and chickpeas.
+    - Simmer for 20 minutes and season with salt.
+
+- name: Chicken quesadillas
+  cuisine: Mexican
+  servings: 2
+  minutes: 20
+  ingredients:
+    - 4 flour tortillas
+    - 200 g cooked chicken, shredded
+    - 120 g grated cheese
+    - 1 small red onion, sliced
+    - Salsa, to serve
+  steps:
+    - Fill half of each tortilla with chicken, onion and cheese, then fold it.
+    - Toast in a dry pan for three minutes on each side.
+    - Cut into wedges and serve with salsa.
