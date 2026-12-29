@@ -12,7 +12,7 @@ Help two people decide what to eat. The site suggests three options at random, a
 To skip the randomizer, choose "Restaurants" or "Recipes" below the two main boxes. Each shows its whole list from A to Z, and tapping an entry opens the same details.
 
 A restaurant shows its cuisine, favorite dishes, notes, and map and website links.
-A recipe shows its ingredients, steps, servings and cooking time.
+A recipe shows its ingredients, steps, servings, cooking time, notes and source. A source that is a link becomes an "Original recipe" button, and any other source is shown as text.
 Optional fields that are left out are not shown.
 
 ## How it works

@@ -1,5 +1,5 @@
 import { load } from "./vendor/js-yaml.js";
-import { LISTS, REEL_STOP, buildReel, findProblems, pick, sortByName } from "./picker.js";
+import { LISTS, REEL_STOP, buildReel, findProblems, isLink, pick, sortByName } from "./picker.js";
 
 // The screens behind the four boxes. The names are also the colors in style.css.
 const SCREENS = {
@@ -263,11 +263,14 @@ function makeOption(item) {
   addList("Ingredients", "ul", item.ingredients);
   addList("Steps", "ol", item.steps);
   if (item.notes) details.append(make("p", item.notes));
+  // A recipe's source can be a link, shown as a button, or plain text.
+  if (item.source && !isLink(item.source)) details.append(make("p", `Source: ${item.source}`));
 
   const links = make("div");
   links.className = "links";
-  for (const [field, text] of [["maps", "Open in Maps"], ["website", "Website"]]) {
-    if (!item[field]) continue;
+  const buttons = [["maps", "Open in Maps"], ["website", "Website"], ["source", "Original recipe"]];
+  for (const [field, text] of buttons) {
+    if (!isLink(item[field])) continue;
     const link = make("a", text);
     link.href = item[field];
     link.target = "_blank";

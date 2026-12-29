@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { load } from "../vendor/js-yaml.js";
-import { LISTS, REEL_STOP, buildReel, findProblems, pick, sortByName } from "../picker.js";
+import { LISTS, REEL_STOP, buildReel, findProblems, isLink, pick, sortByName } from "../picker.js";
 
 const items = (n) => Array.from({ length: n }, (_, i) => ({ name: `Item ${i}` }));
 
@@ -76,6 +76,17 @@ for (const [kind, rules] of Object.entries(LISTS)) {
     assert.deepEqual(findProblems(load(text), rules), [], kind);
   });
 }
+
+test("a recipe's source can be a link, plain text or missing", () => {
+  const recipe = "- name: A\n  ingredients: [x]\n  steps: [y]\n";
+  for (const source of ["", "  source: https://example.com/a", "  source: Mom's cookbook, page 12", "  source:"]) {
+    assert.deepEqual(findProblems(load(recipe + source), LISTS.cook), []);
+  }
+  assert.ok(isLink("https://example.com/a?b=c"));
+  for (const text of ["Mom's cookbook", "see https://example.com", "javascript:alert(1)", 12, undefined, null]) {
+    assert.ok(!isLink(text));
+  }
+});
 
 test("mistakes in a list are explained", () => {
   const out = (yaml) => findProblems(load(yaml), LISTS.out);

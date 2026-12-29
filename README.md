@@ -14,7 +14,9 @@ Open a file on GitHub, press the pencil icon, copy an existing block, change it,
 | List | Required | Optional |
 |---|---|---|
 | Restaurants | `name`, `cuisine` | `favorites`, `maps`, `website`, `notes` |
-| Recipes | `name`, `ingredients`, `steps` | `cuisine`, `servings`, `minutes`, `notes` |
+| Recipes | `name`, `ingredients`, `steps` | `cuisine`, `servings`, `minutes`, `notes`, `source` |
+
+The `source` of a recipe can be a web link or plain text, such as the name of a cookbook.
 
 Put quotes around any text that contains `: ` or ` #`. If a list has a mistake, the site says which entry to fix.
 

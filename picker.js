@@ -11,11 +11,12 @@ export const LISTS = {
     file: "data/recipes.yaml",
     required: ["name", "ingredients", "steps"],
     lists: ["ingredients", "steps"],
-    links: [],
+    links: ["website"],
   },
 };
 
 const isText = (value) => typeof value === "string" || typeof value === "number";
+export const isLink = (value) => /^https?:\/\/\S+$/.test(value);
 const isEmpty = (value) => value === undefined || value === null || value === "";
 
 /** Returns a list of problems in plain words. An empty result means the list is fine. */
@@ -42,8 +43,8 @@ export function findProblems(entries, { required, lists, links }) {
           problems.push(`${label}: put quotes around any line in ${field} that contains ": ".`);
         }
       } else if (links.includes(field)) {
-        if (!/^https?:\/\//.test(value)) {
-          problems.push(`${label}: ${field} must start with https://.`);
+        if (!isLink(value)) {
+          problems.push(`${label}: ${field} must be one link that starts with https://.`);
         }
       } else if (!isText(value)) {
         problems.push(`${label}: ${field} must be plain text.`);
