@@ -14,7 +14,9 @@ Open a file on GitHub, press the pencil icon, copy an existing block, change it,
 | List | Required | Optional |
 |---|---|---|
 | Restaurants | `name`, `cuisine` | `favorites`, `maps`, `website`, `notes` |
-| Recipes | `name`, `ingredients`, `steps` | `cuisine`, `servings`, `minutes`, `notes`, `source` |
+| Recipes | `name`, `ingredients` | `steps`, `cuisine`, `servings`, `minutes`, `notes`, `source` |
+
+To keep an entry in the full list but out of the slot machine, add `randomizer: false`. The poke bowl sauces use this.
 
 The `source` of a recipe can be a web link or plain text, such as the name of a cookbook.
 

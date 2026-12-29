@@ -12,7 +12,7 @@ Help two people decide what to eat. The site suggests three options at random, a
 To skip the randomizer, choose "Restaurants" or "Recipes" below the two main boxes. Each shows its whole list from A to Z, and tapping an entry opens the same details.
 
 A restaurant shows its cuisine, favorite dishes, notes, and map and website links.
-A recipe shows its ingredients, steps, servings, cooking time, notes and source. A source that is a link becomes an "Original recipe" button, and any other source is shown as text.
+A recipe shows its ingredients, steps, servings, cooking time, notes and source. A source that is a link becomes a "Source" button, and any other source is shown as text.
 Optional fields that are left out are not shown.
 
 ## How it works
@@ -52,7 +52,7 @@ Calm, elegant and neat: pastel colors, plenty of empty space, rounded cards, sof
 - **Reduced motion:** if the device asks for less motion, colors fade gently and the result appears without spinning.
 
 ## Picking rule
-- Every item in the chosen list has the same chance.
+- Every item in the chosen list has the same chance, except those marked `randomizer: false`. These are only in the full list. The poke bowl sauces use this, because a sauce is not a meal.
 - The three options are always different items.
 - "Show three others" leaves out the three on screen. If fewer than three others remain, it fills up from the ones on screen.
 - With fewer than six items, the button says "Spin again", because some options must repeat.
