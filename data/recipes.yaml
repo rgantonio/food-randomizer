@@ -12,18 +12,18 @@
 - name: Almondigas
   cuisine: Filipino
   ingredients:
-    - 1 lb ground pork
+    - 500 g ground pork
     - 1 piece patola (ridge gourd), sliced
-    - 4 ounces misua
+    - 125 g misua
     - 1 onion, minced
     - 6 cloves garlic, crushed
     - 3 tablespoons fish sauce
     - 1 raw egg
     - 1 beef cube
-    - 1/8 cup all-purpose flour
+    - 15 g all-purpose flour
     - 1 teaspoon salt
     - 1/2 teaspoon ground black pepper
-    - 5 cups water
+    - 1.25 L water
     - 3 tablespoons cooking oil
   steps:
     - In a large bowl, mix the ground pork, half of the onion, egg, salt, pepper and flour. Set aside.
@@ -39,15 +39,15 @@
 - name: Giniling
   cuisine: Filipino
   ingredients:
-    - 2 lbs ground pork
+    - 1 kg ground pork
     - 12 to 18 hard-boiled quail eggs, shells removed
-    - 3/4 cup diced carrot
-    - 3/4 cup green peas
+    - 100 g diced carrot
+    - 100 g green peas
     - 1 teaspoon garlic powder
-    - 1 can (8 oz) tomato sauce
-    - 1/2 cup raisins
+    - 1 can (250 g) tomato sauce
+    - 75 g raisins
     - 1 medium yellow onion, diced
-    - 1 cup beef broth
+    - 250 ml beef broth
     - 2 tablespoons cooking oil
     - Salt and ground black pepper, to taste
   steps:
@@ -62,7 +62,7 @@
 - name: Philippine Chicken Curry
   cuisine: Filipino
   ingredients:
-    - 2 lbs (1 kg) chicken, cut into serving pieces
+    - 1 kg chicken, cut into serving pieces
     - 1 tablespoon curry powder
     - 1 potato, cubed
     - 4 cloves garlic, minced
@@ -71,21 +71,21 @@
     - 2 long green peppers
     - 1 onion, chopped
     - 2 thumbs ginger, cut into strips
-    - 2 cups (500 ml) coconut milk
-    - 1/2 cup (125 ml) all-purpose cream (optional)
-    - 1 cup (250 ml) water
+    - 500 ml coconut milk
+    - 125 ml all-purpose cream (optional)
+    - 250 ml water
     - Fish sauce and ground black pepper, to taste
   source: https://panlasangpinoy.com/chicken-curry-pinoy-style/
 
 - name: Chicken Adobo
   cuisine: Filipino
   ingredients:
-    - 2 lbs (1 kg) chicken
+    - 1 kg chicken
     - 3 dried bay leaves
     - 4 tablespoons soy sauce
     - 6 tablespoons white vinegar
     - 5 cloves garlic
-    - 1 1/2 cups (350 ml) water
+    - 350 ml water
     - 3 tablespoons cooking oil
     - 1 teaspoon sugar (optional)
     - 1/4 teaspoon salt (optional)
@@ -102,17 +102,17 @@
 - name: Menudo
   cuisine: Filipino
   ingredients:
-    - 2 lbs (1 kg) pork
-    - 1/4 lb (150 g) pig liver
-    - 1 cup diced potatoes
+    - 1 kg pork
+    - 150 g pig liver
+    - 150 g diced potatoes
     - 1 carrot, cubed
-    - 1/2 cup soy sauce
+    - 125 ml soy sauce
     - 1/2 lemon
     - 1 onion, chopped
     - 3 cloves garlic, minced
     - 1 teaspoon sugar
-    - 3/4 cup (200 ml) tomato sauce
-    - 1 cup water
+    - 200 ml tomato sauce
+    - 250 ml water
     - 4 hotdogs, sliced diagonally
     - 2 tablespoons cooking oil
     - 2 to 3 dried bay leaves
@@ -129,11 +129,11 @@
 - name: Ginataang Kalabasa
   cuisine: Filipino
   ingredients:
-    - 1 1/2 lbs (0.75 kg) squash, cubed
+    - 750 g squash, cubed
     - 18 string beans
     - 1 Knorr pork cube
-    - 3 ounces (100 g) pork
-    - 4 cups (1 L) coconut milk
+    - 100 g pork
+    - 1 L coconut milk
     - 1 onion, chopped
     - 2 thumbs ginger, sliced into strips
     - 5 cloves garlic, crushed
@@ -152,10 +152,10 @@
 
 - name: Chicken Egg Fried Rice
   ingredients:
-    - 3 cups cooked white rice
+    - 500 g cooked white rice
     - 2 eggs, beaten
-    - 6 ounces boneless chicken breast
-    - 1 ½ cups frozen mixed vegetables (carrots, green peas and corn)
+    - 175 g boneless chicken breast
+    - 200 g frozen mixed vegetables (carrots, green peas and corn)
     - 1 onion, minced
     - 2 cloves garlic, minced
     - 3 tablespoons cooking oil
@@ -176,9 +176,9 @@
 - name: Fruit Salad
   cuisine: Filipino
   ingredients:
-    - 2 cans (30 oz each, 1.7 kg total) fruit cocktail
-    - 1 can (7.6 oz, 220 g) table cream
-    - 1/2 can (7 oz, 200 ml) condensed milk
+    - 2 cans (850 g each) fruit cocktail
+    - 1 can (220 g) table cream
+    - 1/2 can (200 ml) condensed milk
     - 12 maraschino cherries
   steps:
     - Drain the fruit cocktail in a colander for around 30 minutes.
@@ -198,8 +198,8 @@
     - 1 kg spaghetti sauce
     - Processed cheddar cheese
     - 1 tbsp all-purpose flour
-    - 1 cup water
-    - 1 cup minced onion
+    - 250 ml water
+    - 150 g minced onion
     - 3 cloves garlic
     - Salt and ground black pepper, to taste
   steps:
@@ -233,18 +233,18 @@
 - name: Munggo
   cuisine: Filipino
   ingredients:
-    - 1 cup mung beans
-    - 6 ounces pork, sliced into small thin pieces
+    - 200 g mung beans
+    - 175 g pork, sliced into small thin pieces
     - 1 Knorr pork cube
     - 1 bunch spinach, washed
-    - 1 cup malunggay leaves
+    - 20 g malunggay leaves
     - 2 medium tomatoes, cubed
     - 1 medium onion, cubed
-    - 1/2 cup crumbled chicharon
+    - 25 g crumbled chicharon
     - 4 cloves garlic, chopped into small pieces
     - 1/4 teaspoon ground black pepper
     - 1 to 2 tablespoons fish sauce (patis)
-    - 6 cups water
+    - 1.5 L water
     - 3 tablespoons cooking oil
   source: https://www.youtube.com/watch?v=VkDvtfTXjMI
 
@@ -254,17 +254,17 @@
     - 1 large brown onion, diced
     - 5 garlic cloves, finely diced
     - 5 g flat-leaf parsley
-    - 1 kg (2.2 lbs) beef mince
+    - 1 kg beef mince
     - 2 tbsp (2 g) dried oregano
     - 2 tsp (4 g) smoked paprika
     - 3 tbsp (16 g) ground cumin
     - 1/2 tsp (0.2 g) cayenne pepper (optional, more if you like it spicy)
     - 2 tbsp (35 g) tomato paste
-    - 1/2 cup (125 ml) beef stock
-    - 800 g (28 oz) diced tomatoes
-    - 400 g (14 oz) kidney beans, washed
-    - 2 cups (390 g) jasmine rice
-    - 3 3/4 cups (860 ml) cold water
+    - 125 ml beef stock
+    - 800 g diced tomatoes
+    - 400 g kidney beans, washed
+    - 400 g jasmine rice
+    - 875 ml cold water
     - Seasoning, to taste
     - Sour cream, to serve
     - Coriander, to serve
@@ -272,7 +272,7 @@
 
 - name: Honey Garlic Salmon
   ingredients:
-    - 1.25 kg (2.7 lbs) fresh salmon, cut into 5 fillets, skin on or off
+    - 1.25 kg fresh salmon, cut into 5 fillets, skin on or off
     - 1 tsp (5 ml) olive oil
     - 1 tsp (2.5 g) garlic powder
     - 1 tsp (2.5 g) smoked or regular paprika
@@ -297,7 +297,7 @@
     - Oil
     - Salt, for cooking the pasta
     - 1.5 tbsp unsalted butter
-    - 1 cup thick cream
+    - 250 ml thick cream
     - Parmesan cheese
     - Pepper
   steps:
@@ -315,12 +315,12 @@
 - name: Pork Tapa
   cuisine: Filipino
   ingredients:
-    - 1 kilo pork loin with fat
+    - 1 kg pork loin with fat
     - 1 head garlic, minced
-    - 1/4 cup soy sauce
-    - 1/4 cup calamansi or lemon juice
+    - 60 ml soy sauce
+    - 60 ml calamansi or lemon juice
     - 1 tbsp brown sugar (optional)
-    - 1 1/2 cups Sprite or 7-Up
+    - 375 ml Sprite or 7-Up
     - Salt and pepper, to taste
     - Cooking oil, for frying
   steps:
@@ -328,7 +328,7 @@
     - Slice the pork thinly, as you would for beef tapa.
     - In a large bowl, mix the pork, garlic, soy sauce, calamansi juice, sugar, Sprite, salt and pepper until the sugar dissolves and the meat is coated.
     - Marinate in the fridge overnight. A sealed zip lock bag marinates the meat more evenly.
-    - Heat about 1/4 cup of oil. Fry the meat on low heat for 8 minutes, or until tender and light brown.
+    - Heat about 60 ml of oil. Fry the meat on low heat for 8 minutes, or until tender and light brown.
     - Serve with fried rice, atchara and fried egg.
   source: https://www.panlasangpinoymeatrecipes.com/pork-tapa.htm
 
@@ -373,7 +373,7 @@
     - 3 cloves garlic, diced
     - 1 shallot, diced
     - 1 parsley, diced
-    - 1/2 cup chicken broth
+    - 125 ml chicken broth
     - 1/2 lemon
     - 170 ml full cream
     - 1/2 tsp nutmeg
@@ -409,10 +409,10 @@
   ingredients:
     - 1/2 kg beef sirloin
     - Juice of 12 calamansi, or lemon
-    - 1/3 cup soy sauce
+    - 80 ml soy sauce
     - 4 small onions
     - 1 tsp pepper
-    - 1/2 cup water
+    - 125 ml water
     - Cooking oil
     - Garlic
   steps:
@@ -433,10 +433,10 @@
     - 4 cloves garlic, minced
     - 2 onions, thinly sliced
     - 3 tbsp soy sauce
-    - 2 cups tomato sauce (Pinoy style if possible)
+    - 500 ml tomato sauce (Pinoy style if possible)
     - 4 potatoes, halved or quartered depending on size
     - 2 red bell peppers, sliced
-    - 1/2 cup beef stock
+    - 125 ml beef stock
   steps:
     - Wash and clean the beef well. Put it in a stockpot with the onion and garlic.
     - Pour in the soy sauce and tomato sauce. Let it boil, turn down the heat, and simmer for 1 hour or until it thickens to a sauce.
@@ -465,7 +465,7 @@
     - Add the broccoli leaves.
     - Cut and add the cabbage leaves.
     - Add the corn.
-    - Mix half a cup of water with cornstarch and add it to thicken the sauce.
+    - Mix 125 ml of water with cornstarch and add it to thicken the sauce.
     - Add sugar or oyster sauce if you like.
     - Season with pepper.
   source: https://www.youtube.com/watch?v=WihiSDsh9XM
@@ -473,9 +473,9 @@
 - name: Crispy Paper Liempo
   cuisine: Filipino
   ingredients:
-    - 1/2 kilo thinly sliced liempo
-    - 3/4 cup flour
-    - 3/4 cup cornstarch
+    - 500 g thinly sliced liempo
+    - 100 g flour
+    - 100 g cornstarch
     - Salt and pepper, to taste
     - Oil, for frying
   steps:
@@ -505,13 +505,13 @@
 - name: Chicken Salpicao
   cuisine: Filipino
   ingredients:
-    - 1 kilo chicken breast
+    - 1 kg chicken breast
     - 3 tablespoons soy sauce
     - 1 tablespoon calamansi juice
     - Cooking oil
     - 3 cloves garlic
     - 1 tablespoon butter
-    - 1/2 cup mushrooms
+    - 50 g mushrooms
     - 2 green finger chilies (siling pangsigang, optional)
     - 2 tablespoons oyster sauce
     - Ground black pepper
@@ -533,9 +533,9 @@
   cuisine: Dinner
   ingredients:
     - 2 cod or tilapia fillets
-    - ½ cup salsa verde (cilantro, jalapeño, lime juice, olive oil)
+    - 125 ml salsa verde (cilantro, jalapeño, lime juice, olive oil)
     - Salt and pepper
-    - ½ cup cooked brown rice
+    - 100 g cooked brown rice
     - Steamed broccoli
   steps:
     - Bring the salsa verde to a simmer in a shallow pan.
@@ -546,15 +546,15 @@
 - name: Charred Broccolini Bowl with Tahini Caesar and Crispy Chickpeas
   cuisine: Dinner
   ingredients:
-    - 1 cup canned chickpeas, drained and patted dry
-    - 2 cups broccolini or broccoli florets
+    - 175 g canned chickpeas, drained and patted dry
+    - 200 g broccolini or broccoli florets
     - 2 tbsp tahini
     - 1 tbsp lemon juice
     - 1 tsp Dijon
     - A splash of water
-    - ½ cup cooked quinoa or whole-wheat couscous
+    - 100 g cooked quinoa or whole-wheat couscous
   steps:
-    - Roast the chickpeas and broccolini at 200 °C (400 °F) for 15 minutes.
+    - Roast the chickpeas and broccolini at 200 °C for 15 minutes.
     - Whisk the tahini, lemon juice, Dijon and water into a pourable dressing.
     - Toss with the broccolini and chickpeas over the quinoa.
   source: https://www.realsimple.com/food-recipes/recipe-collections-favorites/healthy-meals/high-protein-recipes
@@ -563,10 +563,10 @@
   cuisine: Dinner
   ingredients:
     - 1 can cannellini beans, or soaked dried corona beans
-    - 1 cup marinara sauce
-    - ¼ cup shredded mozzarella
+    - 250 ml marinara sauce
+    - 30 g shredded mozzarella
     - Italian seasoning
-    - 1 cup fresh spinach or zucchini ribbons
+    - 30 g fresh spinach, or 125 g zucchini ribbons
   steps:
     - Simmer the beans in the marinara until heated through.
     - Top with the cheese and put under the broiler for 2 to 3 minutes.
@@ -577,11 +577,11 @@
   cuisine: Dinner
   ingredients:
     - 2 chicken breasts, sliced into strips
-    - 2 cups halved Brussels sprouts
+    - 175 g halved Brussels sprouts
     - 1 small red onion, sliced
     - 1 tbsp olive oil
     - Garlic powder, salt and pepper
-    - ½ cup cooked quinoa or brown rice
+    - 100 g cooked quinoa or brown rice
   steps:
     - Sear the chicken strips in the oil until golden, then remove.
     - Add the sprouts and onion. Cook until tender.
@@ -592,14 +592,14 @@
   cuisine: Dinner
   ingredients:
     - 200 g shrimp, peeled and deveined
-    - 1 cup snap peas
-    - 1 cup sliced bell peppers
-    - ½ cup shredded carrots
+    - 75 g snap peas
+    - 100 g sliced bell peppers
+    - 50 g shredded carrots
     - 2 tbsp soy sauce
     - 1 tbsp honey
     - 1 tsp minced garlic
     - 1 tsp grated ginger
-    - 1 cup cauliflower rice, or ½ cup brown rice
+    - 100 g cauliflower rice or brown rice
   steps:
     - Stir-fry the shrimp until pink, then set aside.
     - Sauté the vegetables for 3 to 4 minutes.
@@ -611,9 +611,9 @@
   cuisine: Dinner
   ingredients:
     - 150 g chicken breast, cubed
-    - 2 cups cauliflower rice
-    - ½ cup peas
-    - ½ cup diced carrots
+    - 200 g cauliflower rice
+    - 75 g peas
+    - 75 g diced carrots
     - 2 scallions
     - 2 tbsp low-sodium soy sauce
     - 1 tsp sesame oil
@@ -627,11 +627,11 @@
   cuisine: Dinner
   ingredients:
     - 200 g turkey sausage, sliced
-    - 1 cup baby spinach
-    - 1 cup diced tomatoes
-    - ½ cup cannellini beans
-    - 1 cup mini gnocchi, or diced potatoes
-    - 4 cups low-sodium chicken broth
+    - 30 g baby spinach
+    - 200 g diced tomatoes
+    - 100 g cannellini beans
+    - 150 g mini gnocchi, or diced potatoes
+    - 1 L low-sodium chicken broth
     - Italian herbs
   steps:
     - Brown the sausage in a large pot.
@@ -644,8 +644,8 @@
 - name: Greek Yogurt Parfait
   cuisine: Breakfast
   ingredients:
-    - 1 cup plain Greek yogurt
-    - ½ cup mixed berries
+    - 250 g plain Greek yogurt
+    - 75 g mixed berries
     - 2 tbsp rolled oats or granola
     - 1 tsp chia seeds
   steps:
@@ -655,8 +655,8 @@
 - name: Protein-Packed Overnight Oats
   cuisine: Breakfast
   ingredients:
-    - ½ cup rolled oats
-    - ¾ cup unsweetened almond milk
+    - 50 g rolled oats
+    - 200 ml unsweetened almond milk
     - 1 scoop whey or plant protein (20 g or more)
     - 1 tsp chia or flax seeds
     - Cinnamon, vanilla extract and sliced banana (optional)
@@ -669,17 +669,17 @@
   cuisine: Breakfast
   ingredients:
     - 6 egg whites
-    - ½ cup chopped spinach, peppers and onion
+    - 50 g chopped spinach, peppers and onion
     - Salt, pepper and Italian herbs
   steps:
     - Whisk the egg whites and seasonings, then fold in the vegetables.
-    - Pour into muffin tins and bake at 180 °C (350 °F) for 15 minutes.
+    - Pour into muffin tins and bake at 180 °C for 15 minutes.
   source: https://www.health.harvard.edu/blog/a-doctors-recipe-for-a-healthy-breakfast-2017100612479
 
 - name: Savory Cottage Cheese Bowl
   cuisine: Breakfast
   ingredients:
-    - 1 cup low-fat cottage cheese
+    - 250 g low-fat cottage cheese
     - ½ small avocado, diced
     - Cherry tomatoes, cucumber and herbs
     - A drizzle of olive oil and a sprinkle of pepper
@@ -704,8 +704,8 @@
   ingredients:
     - 1 banana
     - 1 tbsp natural peanut butter
-    - ½ cup plain Greek yogurt, or 1 scoop protein powder
-    - ½ to 1 cup milk or milk alternative
+    - 125 g plain Greek yogurt, or 1 scoop protein powder
+    - 125 to 250 ml milk or milk alternative
     - Ice cubes
     - Spinach (optional)
   steps:
@@ -716,7 +716,7 @@
   cuisine: Breakfast
   ingredients:
     - 2 eggs and 1 egg white
-    - 1 cup spinach
+    - 30 g spinach
     - A handful of sliced mushrooms
     - Salt and pepper
     - Cooking spray, or a little olive oil
@@ -728,8 +728,8 @@
 - name: Cottage Cheese Protein Pancakes
   cuisine: Breakfast
   ingredients:
-    - ½ cup cottage cheese
-    - ½ cup oats or oat flour
+    - 125 g cottage cheese
+    - 50 g oats or oat flour
     - 2 eggs
     - 1 tsp baking powder
     - A dash of vanilla
@@ -747,7 +747,7 @@
     - 1 medium sweet potato, cut into wedges
     - Olive oil spray, salt, pepper and paprika
   steps:
-    - Roast the wedges for 25 minutes at 200 °C (400 °F).
+    - Roast the wedges for 25 minutes at 200 °C.
     - Sear the tuna for 2 minutes per side, then rest for 3 minutes.
   source: https://us.myprotein.com/thezone/recipe/healthy-meals/meal-prep-recipes-muscle-building-fat-loss/
 
@@ -756,8 +756,8 @@
   ingredients:
     - 250 g lean ground turkey
     - Taco seasoning
-    - ½ cup cooked brown rice
-    - ½ cup black beans
+    - 100 g cooked brown rice
+    - 100 g black beans
     - Salsa, lettuce and avocado slices
   steps:
     - Cook the turkey with the seasoning until done.
@@ -768,7 +768,7 @@
   cuisine: Muscle building
   ingredients:
     - 4 chicken breasts
-    - 1 cup low-sodium chicken broth
+    - 250 ml low-sodium chicken broth
     - Garlic powder, onion powder and paprika
     - Vegetables and quinoa, to serve
   steps:
@@ -779,8 +779,8 @@
 - name: Greek Yogurt and Berry Parfait
   cuisine: Muscle building
   ingredients:
-    - 1 cup nonfat Greek yogurt
-    - ½ cup mixed berries
+    - 250 g nonfat Greek yogurt
+    - 75 g mixed berries
     - 1 tbsp chia seeds or sliced almonds
   steps:
     - Layer the yogurt, berries, and seeds or nuts in a glass.
@@ -805,21 +805,21 @@
   cuisine: Slimming
   ingredients:
     - 1 can black beans, rinsed
-    - 1 cup cooked brown rice
-    - ½ cup enchilada sauce
+    - 200 g cooked brown rice
+    - 125 ml enchilada sauce
     - Whole-wheat tortillas
     - Shredded low-fat cheese (optional)
   steps:
     - Fill the tortillas with the beans and rice, then roll them.
-    - Top with the sauce and cheese. Bake for 15 minutes at 180 °C (350 °F).
+    - Top with the sauce and cheese. Bake for 15 minutes at 180 °C.
   source: https://www.tasteofhome.com/collection/dinner-recipes-for-weight-loss/
 
 - name: Zucchini-Crust Pizza
   cuisine: Slimming
   ingredients:
-    - 2 cups shredded zucchini, squeezed dry
+    - 250 g shredded zucchini, squeezed dry
     - 1 egg white
-    - ¼ cup part-skim mozzarella
+    - 30 g part-skim mozzarella
     - Tomato sauce
     - Lean protein topping, such as diced turkey breast
   steps:
@@ -835,7 +835,7 @@
     - Salt, pepper and Italian seasoning
   steps:
     - Whisk the egg whites and seasonings, then fold in the vegetables.
-    - Pour into a greased muffin tin and bake for 15 minutes at 180 °C (350 °F).
+    - Pour into a greased muffin tin and bake for 15 minutes at 180 °C.
   source: https://www.eatingwell.com/gallery/7902553/weight-loss-recipes-for-beginners/
 
 # ---------- Poke bowls ----------
@@ -934,7 +934,7 @@
     - Cooked shrimp
     - Cucumber slices and avocado cubes
     - Seaweed salad, or more edamame
-    - ¼ cup soy sauce (sauce)
+    - 60 ml soy sauce (sauce)
     - ½ tbsp sesame oil (sauce)
     - 1 tbsp lime juice (sauce)
     - 1 tbsp lemon juice (sauce)
