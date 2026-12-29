@@ -21,8 +21,10 @@ Optional fields that are left out are not shown.
 
     index.html               the page
     style.css                the look, designed for phones first
-    app.js                   loads the lists, picks, spins the reels, shows the cards
-    vendor/                  the js-yaml library
+    app.js                   loads the lists, spins the reels, shows the cards
+    picker.js                the picking rule and the list checks, testable without a browser
+    tests/                   automatic tests, also run by GitHub on every change
+    vendor/                  copied files: the js-yaml library and the Nunito font
     data/restaurants.yaml    edited by hand
     data/recipes.yaml        edited by hand
 
@@ -40,8 +42,8 @@ Calm, elegant and neat: pastel colors, plenty of empty space, rounded cards, sof
 - All colors are defined once at the top of `style.css`.
 
 ## Animation
-- **Choosing:** the new color spreads out from the button that was pressed, and the art for that choice moves in. Going back returns the page to green.
-- **Drawing:** three reels spin through names from the chosen list. They slow down and stop one after another, in about three seconds. Tapping the reels skips to the result.
+- **Choosing:** the new color spreads out from the button that was pressed, and the art for that choice moves in. Going back returns the page to green. The phone's own back button works too.
+- **Drawing:** three reels spin through names from the chosen list. They slow down and stop one after another, in about three seconds. Tapping the reels, or "Skip", goes straight to the result.
 - **Fairness:** the three options are picked before the reels move. The animation only reveals them.
 - **Reduced motion:** if the device asks for less motion, colors fade gently and the result appears without spinning.
 
@@ -49,7 +51,8 @@ Calm, elegant and neat: pastel colors, plenty of empty space, rounded cards, sof
 - Every item in the chosen list has the same chance.
 - The three options are always different items.
 - "Show three others" leaves out the three on screen. If fewer than three others remain, it fills up from the ones on screen.
-- If a list has fewer than three items, the site shows all of them.
+- With fewer than six items, the button says "Spin again", because some options must repeat.
+- If a list has three items or fewer, the site shows all of them and hides the button.
 
 ## When a list has a mistake
 The site names the file and the problem, instead of showing an empty page.
@@ -57,7 +60,7 @@ The site names the file and the problem, instead of showing an empty page.
 ## How we know it works
 - Automatic tests cover the picking rule, including short lists, and check that both YAML files have the required fields.
 - Tests also check that the reels stop on the options that were picked.
-- Both choices, every card and the animations are checked at phone width and on a desktop.
+- Both choices, the cards and the animations are checked at phone width and on a desktop.
 
 ## What it will not do
 - Remember past meals or avoid repeats between visits.
