@@ -9,7 +9,7 @@ export const LISTS = {
   },
   cook: {
     file: "data/recipes.yaml",
-    required: ["name", "ingredients", "steps"],
+    required: ["name", "ingredients"],
     lists: ["ingredients", "steps"],
     links: ["website"],
   },
@@ -46,6 +46,8 @@ export function findProblems(entries, { required, lists, links }) {
         if (!isLink(value)) {
           problems.push(`${label}: ${field} must be one link that starts with https://.`);
         }
+      } else if (field === "randomizer") {
+        if (typeof value !== "boolean") problems.push(`${label}: randomizer must be true or false.`);
       } else if (!isText(value)) {
         problems.push(`${label}: ${field} must be plain text.`);
       }
@@ -63,6 +65,9 @@ export function shuffle(items, random = Math.random) {
   }
   return result;
 }
+
+/** Leaves out the entries marked "randomizer: false", such as a sauce. */
+export const forRandomizer = (items) => items.filter((item) => item.randomizer !== false);
 
 /**
  * Picks `count` different items, each with the same chance.

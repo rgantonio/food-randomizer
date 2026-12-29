@@ -1,5 +1,5 @@
 import { load } from "./vendor/js-yaml.js";
-import { LISTS, REEL_STOP, buildReel, findProblems, isLink, pick, sortByName } from "./picker.js";
+import { LISTS, REEL_STOP, buildReel, findProblems, forRandomizer, isLink, pick, sortByName } from "./picker.js";
 
 // The screens behind the four boxes. The names are also the colors in style.css.
 const SCREENS = {
@@ -97,7 +97,11 @@ async function showScreen() {
     showAll(entries);
     return;
   }
-  items = entries;
+  items = forRandomizer(entries);
+  if (items.length === 0) {
+    showProblems(LISTS[screen.list].file, ['Every entry is marked "randomizer: false".']);
+    return;
+  }
   $("game").hidden = false;
   spin();
 }
@@ -210,7 +214,7 @@ async function spin() {
   $("spin").textContent = items.length >= 6 ? "Show three others" : "Spin again";
   $("spin").hidden = items.length <= 3;
   $("hint").textContent =
-    items.length <= 3 ? "That is your whole list. Tap one for details." : "Tap one for details.";
+    items.length <= 3 ? "Those are all the choices. Tap one for details." : "Tap one for details.";
 }
 
 function turnReel(strip, { names, time }) {
@@ -268,7 +272,7 @@ function makeOption(item) {
 
   const links = make("div");
   links.className = "links";
-  const buttons = [["maps", "Open in Maps"], ["website", "Website"], ["source", "Original recipe"]];
+  const buttons = [["maps", "Open in Maps"], ["website", "Website"], ["source", "Source"]];
   for (const [field, text] of buttons) {
     if (!isLink(item[field])) continue;
     const link = make("a", text);

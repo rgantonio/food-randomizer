@@ -1,109 +1,1110 @@
 # One entry per dish. Copy a block to add another.
-# Required: name, ingredients, steps. Everything else can be left out.
+# Required: name, ingredients. Everything else can be left out.
 # To remember where a recipe comes from, add a source. It can be a link or plain text:
 #   source: https://example.com/chicken-adobo
 #   source: Mom's cookbook, page 12
+# To keep an entry in the list but out of the slot machine, add:
+#   randomizer: false
 # Put quotes around any text that contains ": " or " #".
-# These recipes are examples. Replace them with your own.
 
-- name: Chicken adobo
+# ---------- Main dishes ----------
+
+- name: Almondigas
   cuisine: Filipino
-  servings: 2
-  minutes: 50
   ingredients:
-    - 500 g chicken thighs
-    - 60 ml soy sauce
-    - 60 ml vinegar
-    - 4 cloves garlic, crushed
-    - 2 bay leaves
-    - 1 tsp whole peppercorns
-    - 120 ml water
-    - 1 tbsp cooking oil
+    - 1 lb ground pork
+    - 1 piece patola (ridge gourd), sliced
+    - 4 ounces misua
+    - 1 onion, minced
+    - 6 cloves garlic, crushed
+    - 3 tablespoons fish sauce
+    - 1 raw egg
+    - 1 beef cube
+    - 1/8 cup all-purpose flour
+    - 1 teaspoon salt
+    - 1/2 teaspoon ground black pepper
+    - 5 cups water
+    - 3 tablespoons cooking oil
   steps:
-    - Brown the chicken in the oil, then add the garlic for one minute.
-    - Add the soy sauce, water, bay leaves and peppercorns.
-    - Pour in the vinegar and let it boil for two minutes without stirring.
-    - Cover and simmer for 30 minutes, until the chicken is cooked through.
-    - Uncover and reduce the sauce until it coats the chicken.
-  notes: Tastes better the next day.
+    - In a large bowl, mix the ground pork, half of the onion, egg, salt, pepper and flour. Set aside.
+    - Heat the oil in a cooking pot. Sauté the garlic and the remaining onion.
+    - Add the beef cube and fish sauce and cook for a minute.
+    - Pour in the water and let it boil.
+    - Form the meat mixture into balls of about a tablespoon and drop them in one by one. Cook for 10 minutes.
+    - Add the patola and cook for 2 to 3 minutes.
+    - Add the misua and cook for 1 to 2 minutes while gently stirring.
+    - Turn off the heat, move to a serving bowl and serve hot.
+  source: https://panlasangpinoy.com/almondigas-misua-patola-recipe/
 
-- name: Tomato basil pasta
-  cuisine: Italian
-  servings: 2
-  minutes: 25
+- name: Giniling
+  cuisine: Filipino
   ingredients:
-    - 200 g spaghetti
-    - 400 g canned tomatoes
-    - 2 cloves garlic, sliced
-    - 2 tbsp olive oil
-    - A handful of basil
-    - Parmesan, to serve
+    - 2 lbs ground pork
+    - 12 to 18 hard-boiled quail eggs, shells removed
+    - 3/4 cup diced carrot
+    - 3/4 cup green peas
+    - 1 teaspoon garlic powder
+    - 1 can (8 oz) tomato sauce
+    - 1/2 cup raisins
+    - 1 medium yellow onion, diced
+    - 1 cup beef broth
+    - 2 tablespoons cooking oil
+    - Salt and ground black pepper, to taste
   steps:
-    - Warm the garlic in the oil until it smells sweet.
-    - Add the tomatoes and simmer for 15 minutes. Season with salt.
-    - Cook the spaghetti, and keep a cup of the cooking water.
-    - Toss the pasta in the sauce with a splash of the water.
-    - Finish with basil and parmesan.
+    - Heat the oil in a cooking pot and sauté the onion.
+    - Once the onion is soft, add the ground pork. Sauté until it turns light brown.
+    - Stir in the garlic powder and raisins.
+    - Pour in the tomato sauce and beef broth. Stir, cover and cook on low to medium heat for 25 to 30 minutes.
+    - Stir in the carrots and green peas. Cover and cook for 7 minutes.
+    - Season with salt and pepper. Add the quail eggs, stir gently and cook for a minute more.
+    - Move to a serving bowl and serve.
 
-- name: Egg fried rice
-  cuisine: Chinese
-  servings: 2
-  minutes: 15
+- name: Philippine Chicken Curry
+  cuisine: Filipino
   ingredients:
-    - 400 g cold cooked rice
-    - 3 eggs, beaten
-    - 3 spring onions, sliced
-    - 100 g frozen peas
-    - 2 tbsp soy sauce
-    - 2 tbsp cooking oil
-  steps:
-    - Scramble the eggs in half of the oil and set them aside.
-    - Fry the peas in the rest of the oil for two minutes.
-    - Add the rice and fry on high heat until it is steaming hot.
-    - Stir in the soy sauce, eggs and spring onions.
-
-- name: Vegetable omelette
-  servings: 2
-  minutes: 15
-  ingredients:
-    - 5 eggs
-    - 1 bell pepper, diced
-    - A handful of spinach
-    - 50 g grated cheese
-    - 1 tbsp butter
-  steps:
-    - Soften the pepper in the butter, then wilt the spinach.
-    - Pour in the beaten eggs and cook on low heat until set.
-    - Add the cheese, fold in half and serve.
-
-- name: Chickpea curry
-  cuisine: Indian
-  servings: 3
-  minutes: 35
-  ingredients:
-    - 400 g canned chickpeas, drained
-    - 400 ml coconut milk
-    - 200 g canned tomatoes
+    - 2 lbs (1 kg) chicken, cut into serving pieces
+    - 1 tablespoon curry powder
+    - 1 potato, cubed
+    - 4 cloves garlic, minced
+    - 2 stalks celery, sliced
+    - 1 red bell pepper, sliced
+    - 2 long green peppers
     - 1 onion, chopped
-    - 2 tbsp curry powder
-    - 1 tbsp cooking oil
-  steps:
-    - Soften the onion in the oil for eight minutes.
-    - Stir in the curry powder for one minute.
-    - Add the tomatoes, coconut milk and chickpeas.
-    - Simmer for 20 minutes and season with salt.
+    - 2 thumbs ginger, cut into strips
+    - 2 cups (500 ml) coconut milk
+    - 1/2 cup (125 ml) all-purpose cream (optional)
+    - 1 cup (250 ml) water
+    - Fish sauce and ground black pepper, to taste
+  source: https://panlasangpinoy.com/chicken-curry-pinoy-style/
 
-- name: Chicken quesadillas
-  cuisine: Mexican
-  servings: 2
-  minutes: 20
+- name: Chicken Adobo
+  cuisine: Filipino
   ingredients:
-    - 4 flour tortillas
-    - 200 g cooked chicken, shredded
-    - 120 g grated cheese
-    - 1 small red onion, sliced
-    - Salsa, to serve
+    - 2 lbs (1 kg) chicken
+    - 3 dried bay leaves
+    - 4 tablespoons soy sauce
+    - 6 tablespoons white vinegar
+    - 5 cloves garlic
+    - 1 1/2 cups (350 ml) water
+    - 3 tablespoons cooking oil
+    - 1 teaspoon sugar (optional)
+    - 1/4 teaspoon salt (optional)
+    - 1 teaspoon whole peppercorn
   steps:
-    - Fill half of each tortilla with chicken, onion and cheese, then fold it.
-    - Toast in a dry pan for three minutes on each side.
-    - Cut into wedges and serve with salsa.
+    - Mix the chicken, soy sauce and garlic in a large bowl. Marinate for at least 1 hour. Longer is better.
+    - Heat the oil in a cooking pot. Pan-fry the marinated chicken for 2 minutes per side.
+    - Pour in the remaining marinade, including the garlic. Add the water and bring to a boil.
+    - Add the bay leaves and peppercorn. Simmer for 30 minutes, or until the chicken is tender.
+    - Add the vinegar. Stir and cook for 10 minutes.
+    - Stir in the sugar and salt, turn the heat off and serve hot.
+  source: https://panlasangpinoy.com/filipino-chicken-adobo-recipe/
+
+- name: Menudo
+  cuisine: Filipino
+  ingredients:
+    - 2 lbs (1 kg) pork
+    - 1/4 lb (150 g) pig liver
+    - 1 cup diced potatoes
+    - 1 carrot, cubed
+    - 1/2 cup soy sauce
+    - 1/2 lemon
+    - 1 onion, chopped
+    - 3 cloves garlic, minced
+    - 1 teaspoon sugar
+    - 3/4 cup (200 ml) tomato sauce
+    - 1 cup water
+    - 4 hotdogs, sliced diagonally
+    - 2 tablespoons cooking oil
+    - 2 to 3 dried bay leaves
+    - Salt and pepper, to taste
+  steps:
+    - Combine the pork, soy sauce and lemon in a bowl. Marinate for at least 1 hour.
+    - Heat the oil in a pan. Sauté the garlic and onion.
+    - Add the marinated pork. Cook for 5 to 7 minutes.
+    - Pour in the tomato sauce and water, then add the bay leaves. Let it boil, then simmer for 30 minutes to an hour, depending on how tough the pork is. Add water as needed.
+    - Add the liver and hotdogs. Cook for 5 minutes.
+    - Add the potatoes, carrot, sugar, salt and pepper. Stir and cook for 8 to 12 minutes, then serve.
+  source: https://panlasangpinoy.com/pork-menudo-recipe/
+
+- name: Ginataang Kalabasa
+  cuisine: Filipino
+  ingredients:
+    - 1 1/2 lbs (0.75 kg) squash, cubed
+    - 18 string beans
+    - 1 Knorr pork cube
+    - 3 ounces (100 g) pork
+    - 4 cups (1 L) coconut milk
+    - 1 onion, chopped
+    - 2 thumbs ginger, sliced into strips
+    - 5 cloves garlic, crushed
+    - ¼ teaspoon ground black pepper
+    - 1 tablespoon cooking oil
+    - Fish sauce, to taste
+  steps:
+    - Heat the oil in a pan. Cook the pork until brown and crispy.
+    - Sauté the garlic, onion and ginger.
+    - Once the onion softens, stir in the coconut milk. Cover and let it boil, then boil on medium heat for 5 minutes.
+    - Add the pork cube and squash. Cook for 5 minutes.
+    - Add the string beans. Cook for 5 to 8 minutes.
+    - Season with the black pepper, and fish sauce as needed.
+    - Move to a serving plate and serve with warm rice.
+  source: https://panlasangpinoy.com/ginataang-kalabasa-at-sitaw/
+
+- name: Chicken Egg Fried Rice
+  ingredients:
+    - 3 cups cooked white rice
+    - 2 eggs, beaten
+    - 6 ounces boneless chicken breast
+    - 1 ½ cups frozen mixed vegetables (carrots, green peas and corn)
+    - 1 onion, minced
+    - 2 cloves garlic, minced
+    - 3 tablespoons cooking oil
+    - Salt and ground black pepper, to taste
+    - 1 tablespoon oyster sauce (sauce)
+    - 3 tablespoons soy sauce (sauce)
+    - 1/2 teaspoon sesame oil (sauce)
+  steps:
+    - Cut the chicken into small pieces. Mix well with the sauce ingredients in a bowl and set aside.
+    - Heat the oil in a pan. Fry the beaten eggs until done, then remove, chop and set aside.
+    - In the remaining oil, sauté the garlic and onion. Add more oil if needed.
+    - Once the onion softens, add the marinated chicken. Stir-fry for 2 to 3 minutes.
+    - Add the vegetables. Stir-fry for 2 minutes.
+    - Add the rice. Toss until well blended and cook for 3 minutes.
+    - Season with salt and pepper, and serve immediately.
+  source: https://panlasangpinoy.com/chicken-fried-rice-recipe/
+
+- name: Fruit Salad
+  cuisine: Filipino
+  ingredients:
+    - 2 cans (30 oz each, 1.7 kg total) fruit cocktail
+    - 1 can (7.6 oz, 220 g) table cream
+    - 1/2 can (7 oz, 200 ml) condensed milk
+    - 12 maraschino cherries
+  steps:
+    - Drain the fruit cocktail in a colander for around 30 minutes.
+    - Put the fruit in a mixing bowl. Add the table cream, condensed milk and cherries.
+    - Fold gently until well mixed. Cover with cling wrap and refrigerate overnight.
+    - Move to a serving bowl and serve.
+  source: https://panlasangpinoy.com/pinoy-fruit-salad-recipe/
+
+- name: Filipino Spaghetti
+  cuisine: Filipino
+  ingredients:
+    - 500 g spaghetti
+    - 500 g ground pork
+    - 1 pork cube
+    - 3 tbsp liver spread
+    - 12 hotdogs
+    - 1 kg spaghetti sauce
+    - Processed cheddar cheese
+    - 1 tbsp all-purpose flour
+    - 1 cup water
+    - 1 cup minced onion
+    - 3 cloves garlic
+    - Salt and ground black pepper, to taste
+  steps:
+    - Cook the spaghetti al dente, following the package. Drain, cover and set aside.
+    - Heat the oil in a pan. Sauté the onion and garlic.
+    - Once the onion softens, add the ground pork. Cook until it turns light brown.
+    - Add the hotdogs. Sauté for 30 seconds.
+    - Add the flour. Cook for 1 minute.
+    - Pour in the spaghetti sauce and water. Stir until smooth, cover and let it boil.
+    - Add the pork cube. Cook for 15 to 18 minutes, or until the sauce is thick enough.
+    - Add the liver spread, and season with salt and pepper as needed.
+    - Add the spaghetti and toss until fully coated.
+    - Top with shredded cheddar cheese and serve.
+
+- name: Filipino Spaghetti (Thea style)
+  cuisine: Filipino
+  ingredients:
+    - 500 g spaghetti
+    - 500 g ground pork
+    - 1 pack Del Monte spaghetti sauce
+    - 1 pork cube
+    - 12 hotdogs
+    - Processed cheddar cheese
+    - Banana catsup
+    - Condensed milk
+    - 1 kg spaghetti sauce
+    - 1 onion
+    - Salt and pepper
+  notes: The steps are under "Filipino Spaghetti". A few of the ingredients there are different.
+
+- name: Munggo
+  cuisine: Filipino
+  ingredients:
+    - 1 cup mung beans
+    - 6 ounces pork, sliced into small thin pieces
+    - 1 Knorr pork cube
+    - 1 bunch spinach, washed
+    - 1 cup malunggay leaves
+    - 2 medium tomatoes, cubed
+    - 1 medium onion, cubed
+    - 1/2 cup crumbled chicharon
+    - 4 cloves garlic, chopped into small pieces
+    - 1/4 teaspoon ground black pepper
+    - 1 to 2 tablespoons fish sauce (patis)
+    - 6 cups water
+    - 3 tablespoons cooking oil
+  source: https://www.youtube.com/watch?v=VkDvtfTXjMI
+
+- name: Chili Con Carne
+  ingredients:
+    - 2 tbsp (30 ml) olive oil
+    - 1 large brown onion, diced
+    - 5 garlic cloves, finely diced
+    - 5 g flat-leaf parsley
+    - 1 kg (2.2 lbs) beef mince
+    - 2 tbsp (2 g) dried oregano
+    - 2 tsp (4 g) smoked paprika
+    - 3 tbsp (16 g) ground cumin
+    - 1/2 tsp (0.2 g) cayenne pepper (optional, more if you like it spicy)
+    - 2 tbsp (35 g) tomato paste
+    - 1/2 cup (125 ml) beef stock
+    - 800 g (28 oz) diced tomatoes
+    - 400 g (14 oz) kidney beans, washed
+    - 2 cups (390 g) jasmine rice
+    - 3 3/4 cups (860 ml) cold water
+    - Seasoning, to taste
+    - Sour cream, to serve
+    - Coriander, to serve
+  source: https://www.youtube.com/watch?v=HIYHDNKOMYk
+
+- name: Honey Garlic Salmon
+  ingredients:
+    - 1.25 kg (2.7 lbs) fresh salmon, cut into 5 fillets, skin on or off
+    - 1 tsp (5 ml) olive oil
+    - 1 tsp (2.5 g) garlic powder
+    - 1 tsp (2.5 g) smoked or regular paprika
+    - 2 tbsp (28 g) clarified or unsalted butter, or 40 ml olive oil (sauce)
+    - 6 garlic cloves, minced (sauce)
+    - 2 tbsp (40 ml) chicken or vegetable stock (sauce)
+    - 1 1/2 tbsp (30 ml) light soy sauce (sauce)
+    - 1/2 lemon, juiced (sauce)
+    - 5 tbsp (70 g) honey (sauce)
+    - 1 tbsp (20 ml) peanut oil (broccoli)
+    - 2 heads broccoli, cut into florets, stems trimmed
+    - Pinch of sesame seeds (optional, broccoli)
+    - Seasoning, to taste
+  source: https://www.youtube.com/watch?v=-3h4O4on_-4
+
+- name: Creamy Garlic Lemon Pasta
+  ingredients:
+    - 4 large cloves garlic
+    - 1 real lemon
+    - Parsley
+    - Pasta (spaghetti preferred)
+    - Oil
+    - Salt, for cooking the pasta
+    - 1.5 tbsp unsalted butter
+    - 1 cup thick cream
+    - Parmesan cheese
+    - Pepper
+  steps:
+    - Cook the pasta with oil and salt.
+    - Thinly slice the garlic. You can also mince it.
+    - Slice the zest off the lemon, then cut it into thin strips.
+    - Squeeze out the lemon juice. You only need half of the lemon.
+    - Heat the oil and butter in a pan. Fry the garlic, but do not let it get too brown.
+    - Add the zest and lemon juice and let them cook.
+    - Add the cream and season with pepper.
+    - Mix the pasta into the sauce and add the parsley.
+    - Grate parmesan on top.
+  source: https://www.youtube.com/watch?v=i84Sc5uvQa8
+
+- name: Pork Tapa
+  cuisine: Filipino
+  ingredients:
+    - 1 kilo pork loin with fat
+    - 1 head garlic, minced
+    - 1/4 cup soy sauce
+    - 1/4 cup calamansi or lemon juice
+    - 1 tbsp brown sugar (optional)
+    - 1 1/2 cups Sprite or 7-Up
+    - Salt and pepper, to taste
+    - Cooking oil, for frying
+  steps:
+    - If the pork is from the wet market, wash it in running water and drain for a few minutes.
+    - Slice the pork thinly, as you would for beef tapa.
+    - In a large bowl, mix the pork, garlic, soy sauce, calamansi juice, sugar, Sprite, salt and pepper until the sugar dissolves and the meat is coated.
+    - Marinate in the fridge overnight. A sealed zip lock bag marinates the meat more evenly.
+    - Heat about 1/4 cup of oil. Fry the meat on low heat for 8 minutes, or until tender and light brown.
+    - Serve with fried rice, atchara and fried egg.
+  source: https://www.panlasangpinoymeatrecipes.com/pork-tapa.htm
+
+- name: Bistek (Ninong Ry)
+  cuisine: Filipino
+  ingredients:
+    - Beef, sliced super thin
+    - Soy sauce
+    - Calamansi
+    - Onions
+    - Garlic powder
+  source: https://www.youtube.com/watch?v=mhAb8XDH0SY
+
+- name: Adobo
+  cuisine: Filipino
+  ingredients:
+    - 3 small onions
+    - Half a head of garlic
+    - 1 kg pork
+    - Salt
+    - Pepper
+    - 4 tbsp soy sauce
+    - A bit of water
+    - 3 tbsp vinegar
+    - Dried laurel leaf
+  steps:
+    - Sauté the garlic and onions.
+    - Cook the pork first.
+    - Add the soy sauce and a bit of water to render.
+    - Cook thoroughly.
+    - Add boiling water, and scrape in the meat simmering on the sides.
+    - Cook until it boils again.
+    - Add the dried laurel leaf.
+    - Add the vinegar.
+  source: https://www.youtube.com/watch?v=7fCrES-hP7I
+
+- name: Creamy Lemon Chicken
+  ingredients:
+    - 500 g chicken breasts, best with skin for the juicy oil
+    - 2 tbsp olive oil
+    - 2 tbsp butter
+    - 3 cloves garlic, diced
+    - 1 shallot, diced
+    - 1 parsley, diced
+    - 1/2 cup chicken broth
+    - 1/2 lemon
+    - 170 ml full cream
+    - 1/2 tsp nutmeg
+  steps:
+    - Make open cuts in the chicken, without cutting it into pieces. Season with salt and pepper if you like.
+    - Heat the olive oil and 1 tbsp of the butter in a pan.
+    - Cook the chicken until done, then take it out and set aside.
+    - Add the other 1 tbsp of butter. Sauté the garlic until light brown, then the shallot.
+    - Pour in the chicken broth and squeeze in the juice of the lemon.
+    - Add the parsley, cream, nutmeg and a pinch of salt.
+    - Cook the sauce for 2 to 3 minutes, until it simmers.
+    - Put the chicken back and cook until it is drenched in sauce.
+    - Garnish with more parsley.
+  notes: For more people, use more chicken and scale the rest.
+  source: https://www.youtube.com/watch?v=KZKpTufNNDE
+
+- name: Giniling Repolyo
+  cuisine: Filipino
+  ingredients:
+    - 2 onions, cut into long strips
+    - 8 cloves garlic, pounded (dinakdak)
+    - 2 red tomatoes, sliced
+    - 400 g ground pork
+    - 1/2 tsp salt and pepper
+    - 1.5 tbsp soy sauce
+    - 1.5 tbsp oyster sauce
+    - Water, to deglaze later
+    - Chopped cabbage
+  source: https://www.youtube.com/watch?v=Bbzucug7YhA
+
+- name: Beef Steak
+  cuisine: Filipino
+  ingredients:
+    - 1/2 kg beef sirloin
+    - Juice of 12 calamansi, or lemon
+    - 1/3 cup soy sauce
+    - 4 small onions
+    - 1 tsp pepper
+    - 1/2 cup water
+    - Cooking oil
+    - Garlic
+  steps:
+    - Mix the beef well with the calamansi and soy sauce. Marinate for 1 hour or more.
+    - Cut the onions into rings.
+    - Sauté the onions in the oil first, then set them aside.
+    - Cook the beef.
+    - Move the beef aside in the pan and sauté the garlic beside it.
+    - Mix, then add the remaining marinade.
+    - Add the water if there is not enough sauce.
+    - Simmer until the beef is tender.
+  source: https://www.youtube.com/watch?v=BWo6MmW91Z0
+
+- name: Beef Mechado
+  cuisine: Filipino
+  ingredients:
+    - 1 kg beef brisket (with fat)
+    - 4 cloves garlic, minced
+    - 2 onions, thinly sliced
+    - 3 tbsp soy sauce
+    - 2 cups tomato sauce (Pinoy style if possible)
+    - 4 potatoes, halved or quartered depending on size
+    - 2 red bell peppers, sliced
+    - 1/2 cup beef stock
+  steps:
+    - Wash and clean the beef well. Put it in a stockpot with the onion and garlic.
+    - Pour in the soy sauce and tomato sauce. Let it boil, turn down the heat, and simmer for 1 hour or until it thickens to a sauce.
+    - Add the potatoes and cook until the meat is tender. Add the bell pepper and cook for a few minutes more.
+  source: https://www.youtube.com/watch?v=LBpUPiWjtj0
+
+- name: Chopsuey
+  cuisine: Filipino
+  ingredients:
+    - 1 onion, cut into big slices
+    - 4 cloves garlic, minced
+    - 1/2 kg chicken breast, sliced
+    - Salt and pepper
+    - Cabbage
+    - Broccoli
+    - Carrots
+    - Young corn
+    - 4 tbsp cornstarch
+    - Oyster sauce
+  steps:
+    - Season the chicken with salt and pepper.
+    - Add 2 tbsp of the cornstarch.
+    - Sauté the garlic and onion.
+    - Cook the chicken.
+    - Cut the carrots into thin round slices.
+    - Add the broccoli leaves.
+    - Cut and add the cabbage leaves.
+    - Add the corn.
+    - Mix half a cup of water with cornstarch and add it to thicken the sauce.
+    - Add sugar or oyster sauce if you like.
+    - Season with pepper.
+  source: https://www.youtube.com/watch?v=WihiSDsh9XM
+
+- name: Crispy Paper Liempo
+  cuisine: Filipino
+  ingredients:
+    - 1/2 kilo thinly sliced liempo
+    - 3/4 cup flour
+    - 3/4 cup cornstarch
+    - Salt and pepper, to taste
+    - Oil, for frying
+  steps:
+    - Mix the flour and cornstarch.
+    - Season the liempo with salt and pepper.
+    - Coat the liempo.
+    - Heat the oil in a deep frying pan.
+    - Cook the liempo quickly.
+  source: https://www.youtube.com/watch?v=BzTBIwFQ428
+
+- name: Gyudon
+  cuisine: Japanese
+  ingredients:
+    - 140 ml water
+    - 100 ml mirin
+    - 60 ml soy sauce
+    - 2 tbsp sugar
+    - A sprinkle of dashi
+    - 1 huge onion
+    - 200 g thinly sliced beef
+  steps:
+    - Mix all the liquids first and cook the sauce.
+    - Cook the onion next.
+    - Cook the beef last.
+  source: https://www.youtube.com/watch?v=BVgf5GOcCsQ&t=276s
+
+- name: Chicken Salpicao
+  cuisine: Filipino
+  ingredients:
+    - 1 kilo chicken breast
+    - 3 tablespoons soy sauce
+    - 1 tablespoon calamansi juice
+    - Cooking oil
+    - 3 cloves garlic
+    - 1 tablespoon butter
+    - 1/2 cup mushrooms
+    - 2 green finger chilies (siling pangsigang, optional)
+    - 2 tablespoons oyster sauce
+    - Ground black pepper
+    - 2 tablespoons white sugar
+    - Parsley, for garnish (optional)
+  steps:
+    - Marinate the chicken in the calamansi juice and soy sauce.
+    - Fry the garlic until crisp and toasted, but not burned. Take it out and keep the oil.
+    - Melt the butter in the garlic oil.
+    - Sauté the mushrooms.
+    - Add the chicken and cook it.
+    - Add the oyster sauce and pepper.
+    - Add the sugar if the oyster sauce is not that sweet.
+  source: https://www.youtube.com/watch?v=f3rqU9lY6Vk
+
+# ---------- Dinner choices ----------
+
+- name: Salsa Verde Poached Fish
+  cuisine: Dinner
+  ingredients:
+    - 2 cod or tilapia fillets
+    - ½ cup salsa verde (cilantro, jalapeño, lime juice, olive oil)
+    - Salt and pepper
+    - ½ cup cooked brown rice
+    - Steamed broccoli
+  steps:
+    - Bring the salsa verde to a simmer in a shallow pan.
+    - Nestle the fish in the sauce, cover, and poach for 8 to 10 minutes, until opaque.
+    - Season, and serve over the rice with the broccoli.
+  source: https://www.prevention.com/food-nutrition/healthy-eating/g30705839/high-protein-low-carb-meal-ideas/
+
+- name: Charred Broccolini Bowl with Tahini Caesar and Crispy Chickpeas
+  cuisine: Dinner
+  ingredients:
+    - 1 cup canned chickpeas, drained and patted dry
+    - 2 cups broccolini or broccoli florets
+    - 2 tbsp tahini
+    - 1 tbsp lemon juice
+    - 1 tsp Dijon
+    - A splash of water
+    - ½ cup cooked quinoa or whole-wheat couscous
+  steps:
+    - Roast the chickpeas and broccolini at 200 °C (400 °F) for 15 minutes.
+    - Whisk the tahini, lemon juice, Dijon and water into a pourable dressing.
+    - Toss with the broccolini and chickpeas over the quinoa.
+  source: https://www.realsimple.com/food-recipes/recipe-collections-favorites/healthy-meals/high-protein-recipes
+
+- name: Cheesy Marinara Beans Skillet
+  cuisine: Dinner
+  ingredients:
+    - 1 can cannellini beans, or soaked dried corona beans
+    - 1 cup marinara sauce
+    - ¼ cup shredded mozzarella
+    - Italian seasoning
+    - 1 cup fresh spinach or zucchini ribbons
+  steps:
+    - Simmer the beans in the marinara until heated through.
+    - Top with the cheese and put under the broiler for 2 to 3 minutes.
+    - Fold in the spinach just before serving.
+  source: https://www.eatingwell.com/gallery/7964017/dietitian-budget-high-protein-dinner-recipes/
+
+- name: Chicken and Brussels Sprouts Skillet
+  cuisine: Dinner
+  ingredients:
+    - 2 chicken breasts, sliced into strips
+    - 2 cups halved Brussels sprouts
+    - 1 small red onion, sliced
+    - 1 tbsp olive oil
+    - Garlic powder, salt and pepper
+    - ½ cup cooked quinoa or brown rice
+  steps:
+    - Sear the chicken strips in the oil until golden, then remove.
+    - Add the sprouts and onion. Cook until tender.
+    - Return the chicken and toss everything with the garlic powder, salt and pepper.
+  source: https://www.thekitchn.com/easy-high-protein-veggie-packed-dinners-23136811
+
+- name: Honey-Garlic Shrimp Stir-Fry
+  cuisine: Dinner
+  ingredients:
+    - 200 g shrimp, peeled and deveined
+    - 1 cup snap peas
+    - 1 cup sliced bell peppers
+    - ½ cup shredded carrots
+    - 2 tbsp soy sauce
+    - 1 tbsp honey
+    - 1 tsp minced garlic
+    - 1 tsp grated ginger
+    - 1 cup cauliflower rice, or ½ cup brown rice
+  steps:
+    - Stir-fry the shrimp until pink, then set aside.
+    - Sauté the vegetables for 3 to 4 minutes.
+    - Stir in the soy sauce, honey, garlic, ginger and shrimp. Heat through.
+    - Serve over the cauliflower rice or rice.
+  source: https://www.thekitchn.com/easy-high-protein-veggie-packed-dinners-23136811
+
+- name: Chicken with Fried Cauliflower Rice
+  cuisine: Dinner
+  ingredients:
+    - 150 g chicken breast, cubed
+    - 2 cups cauliflower rice
+    - ½ cup peas
+    - ½ cup diced carrots
+    - 2 scallions
+    - 2 tbsp low-sodium soy sauce
+    - 1 tsp sesame oil
+  steps:
+    - Sear the chicken cubes until golden, then remove.
+    - Stir-fry the cauliflower rice and vegetables for 5 minutes.
+    - Add the soy sauce, sesame oil and chicken, and toss until combined.
+  source: https://www.prevention.com/food-nutrition/healthy-eating/g30705839/high-protein-low-carb-meal-ideas/
+
+- name: One-Pot Italian Sausage Gnocchi Soup
+  cuisine: Dinner
+  ingredients:
+    - 200 g turkey sausage, sliced
+    - 1 cup baby spinach
+    - 1 cup diced tomatoes
+    - ½ cup cannellini beans
+    - 1 cup mini gnocchi, or diced potatoes
+    - 4 cups low-sodium chicken broth
+    - Italian herbs
+  steps:
+    - Brown the sausage in a large pot.
+    - Add the broth, herbs, tomatoes, beans and gnocchi. Simmer until the gnocchi floats.
+    - Stir in the spinach until wilted.
+  source: https://www.realsimple.com/food-recipes/recipe-collections-favorites/healthy-meals/high-protein-recipes
+
+# ---------- Breakfast ----------
+
+- name: Greek Yogurt Parfait
+  cuisine: Breakfast
+  ingredients:
+    - 1 cup plain Greek yogurt
+    - ½ cup mixed berries
+    - 2 tbsp rolled oats or granola
+    - 1 tsp chia seeds
+  steps:
+    - Layer the yogurt, berries, oats and chia seeds in a bowl, or in a jar to take with you.
+  source: https://www.womenshealthmag.com/weight-loss/a19993913/protein-breakfast-ideas/
+
+- name: Protein-Packed Overnight Oats
+  cuisine: Breakfast
+  ingredients:
+    - ½ cup rolled oats
+    - ¾ cup unsweetened almond milk
+    - 1 scoop whey or plant protein (20 g or more)
+    - 1 tsp chia or flax seeds
+    - Cinnamon, vanilla extract and sliced banana (optional)
+  steps:
+    - Stir the ingredients in a jar and refrigerate overnight.
+    - Top with fruit in the morning.
+  source: https://www.womenshealthmag.com/weight-loss/a19993913/protein-breakfast-ideas/
+
+- name: Veggie and Egg-White Muffins
+  cuisine: Breakfast
+  ingredients:
+    - 6 egg whites
+    - ½ cup chopped spinach, peppers and onion
+    - Salt, pepper and Italian herbs
+  steps:
+    - Whisk the egg whites and seasonings, then fold in the vegetables.
+    - Pour into muffin tins and bake at 180 °C (350 °F) for 15 minutes.
+  source: https://www.health.harvard.edu/blog/a-doctors-recipe-for-a-healthy-breakfast-2017100612479
+
+- name: Savory Cottage Cheese Bowl
+  cuisine: Breakfast
+  ingredients:
+    - 1 cup low-fat cottage cheese
+    - ½ small avocado, diced
+    - Cherry tomatoes, cucumber and herbs
+    - A drizzle of olive oil and a sprinkle of pepper
+  steps:
+    - Combine everything in a bowl. No cooking needed.
+  source: https://www.eatingwell.com/kristen-bell-high-protein-snack-recipe-11725177
+
+- name: Tuna-Avocado Toast
+  cuisine: Breakfast
+  ingredients:
+    - 1 slice whole-grain bread
+    - ½ can tuna in water, drained
+    - ¼ avocado, mashed
+    - Lemon juice, salt and pepper
+    - Hot sauce (optional)
+  steps:
+    - Toast the bread, then top with the mashed avocado and the tuna mixture.
+  source: https://www.eatingwell.com/best-high-protein-breakfast-for-weight-loss-8776445
+
+- name: Peanut Butter Banana Smoothie
+  cuisine: Breakfast
+  ingredients:
+    - 1 banana
+    - 1 tbsp natural peanut butter
+    - ½ cup plain Greek yogurt, or 1 scoop protein powder
+    - ½ to 1 cup milk or milk alternative
+    - Ice cubes
+    - Spinach (optional)
+  steps:
+    - Blend until smooth.
+  source: https://engagement.source.colostate.edu/want-to-stop-craving-snacks-and-sweets-a-high-protein-breakfast-could-help/
+
+- name: Spinach-Mushroom Egg Scramble
+  cuisine: Breakfast
+  ingredients:
+    - 2 eggs and 1 egg white
+    - 1 cup spinach
+    - A handful of sliced mushrooms
+    - Salt and pepper
+    - Cooking spray, or a little olive oil
+  steps:
+    - Sauté the vegetables.
+    - Add the beaten eggs and scramble until cooked.
+  source: https://www.eatingwell.com/best-high-protein-breakfast-for-weight-loss-8776445
+
+- name: Cottage Cheese Protein Pancakes
+  cuisine: Breakfast
+  ingredients:
+    - ½ cup cottage cheese
+    - ½ cup oats or oat flour
+    - 2 eggs
+    - 1 tsp baking powder
+    - A dash of vanilla
+  steps:
+    - Blend everything.
+    - Cook on a nonstick griddle for 2 to 3 minutes per side.
+  source: https://novi-health.com/library/high-protein-breakfast-options-for-building-muscle-mass
+
+# ---------- Muscle building ----------
+
+- name: Seared Tuna Steak and Sweet Potato Wedges
+  cuisine: Muscle building
+  ingredients:
+    - 1 tuna steak (150 g)
+    - 1 medium sweet potato, cut into wedges
+    - Olive oil spray, salt, pepper and paprika
+  steps:
+    - Roast the wedges for 25 minutes at 200 °C (400 °F).
+    - Sear the tuna for 2 minutes per side, then rest for 3 minutes.
+  source: https://us.myprotein.com/thezone/recipe/healthy-meals/meal-prep-recipes-muscle-building-fat-loss/
+
+- name: Turkey Taco Bowls
+  cuisine: Muscle building
+  ingredients:
+    - 250 g lean ground turkey
+    - Taco seasoning
+    - ½ cup cooked brown rice
+    - ½ cup black beans
+    - Salsa, lettuce and avocado slices
+  steps:
+    - Cook the turkey with the seasoning until done.
+    - Assemble over the rice and beans, and add the toppings.
+  source: https://www.simplyrecipes.com/ground-turkey-dinner-recipes-11705219
+
+- name: Pulled Chicken Breast Meal Prep
+  cuisine: Muscle building
+  ingredients:
+    - 4 chicken breasts
+    - 1 cup low-sodium chicken broth
+    - Garlic powder, onion powder and paprika
+    - Vegetables and quinoa, to serve
+  steps:
+    - Simmer the breasts in the broth and spices for 20 minutes, then shred with forks.
+    - Portion into containers with the vegetables and quinoa.
+  source: https://www.mealpro.net/blog/10-bodybuilding-meal-prep-recipe-ideas-build-muscle/
+
+- name: Greek Yogurt and Berry Parfait
+  cuisine: Muscle building
+  ingredients:
+    - 1 cup nonfat Greek yogurt
+    - ½ cup mixed berries
+    - 1 tbsp chia seeds or sliced almonds
+  steps:
+    - Layer the yogurt, berries, and seeds or nuts in a glass.
+  source: https://www.healthline.com/nutrition/26-muscle-building-foods
+
+# ---------- Slimming ----------
+
+- name: Tuna Salad Lettuce Wraps
+  cuisine: Slimming
+  ingredients:
+    - 1 can tuna in water, drained
+    - 2 tbsp nonfat Greek yogurt, or light mayo
+    - 1 tsp Dijon mustard
+    - Chopped celery and red onion
+    - Romaine or butter lettuce leaves
+  steps:
+    - Mix the tuna, yogurt, mustard, celery and onion.
+    - Spoon into the leaves.
+  source: https://www.eatingwell.com/high-protein-make-ahead-lunches-for-weight-loss-11722309
+
+- name: Black Bean and Rice Enchiladas
+  cuisine: Slimming
+  ingredients:
+    - 1 can black beans, rinsed
+    - 1 cup cooked brown rice
+    - ½ cup enchilada sauce
+    - Whole-wheat tortillas
+    - Shredded low-fat cheese (optional)
+  steps:
+    - Fill the tortillas with the beans and rice, then roll them.
+    - Top with the sauce and cheese. Bake for 15 minutes at 180 °C (350 °F).
+  source: https://www.tasteofhome.com/collection/dinner-recipes-for-weight-loss/
+
+- name: Zucchini-Crust Pizza
+  cuisine: Slimming
+  ingredients:
+    - 2 cups shredded zucchini, squeezed dry
+    - 1 egg white
+    - ¼ cup part-skim mozzarella
+    - Tomato sauce
+    - Lean protein topping, such as diced turkey breast
+  steps:
+    - Mix the zucchini, egg white and cheese. Press into a pan and bake for 12 minutes.
+    - Add the sauce and toppings, and bake for 8 minutes more.
+  source: https://www.tasteofhome.com/collection/dinner-recipes-for-weight-loss/
+
+- name: Egg-White Veggie Muffins
+  cuisine: Slimming
+  ingredients:
+    - 6 egg whites
+    - Chopped spinach, bell pepper and onion
+    - Salt, pepper and Italian seasoning
+  steps:
+    - Whisk the egg whites and seasonings, then fold in the vegetables.
+    - Pour into a greased muffin tin and bake for 15 minutes at 180 °C (350 °F).
+  source: https://www.eatingwell.com/gallery/7902553/weight-loss-recipes-for-beginners/
+
+# ---------- Poke bowls ----------
+
+- name: Classic Ahi Tuna Poke
+  cuisine: Poke bowl
+  ingredients:
+    - White or brown rice
+    - Sushi-grade ahi tuna, cubed
+    - Cucumber slices, avocado chunks and scallions
+    - Steamed edamame
+    - 2 tbsp soy sauce (sauce)
+    - 1 tbsp rice vinegar (sauce)
+    - 1 tsp sesame oil (sauce)
+    - 1 tsp honey (sauce)
+    - 1 tsp grated fresh ginger (sauce)
+  steps:
+    - Whisk the sauce ingredients until smooth.
+    - Assemble the bowl and drizzle the sauce over it.
+  source: https://therecipecritic.com/poke-bowl-recipe/
+
+- name: Spicy Salmon Poke
+  cuisine: Poke bowl
+  ingredients:
+    - Sushi rice, or short-grain white rice
+    - Fresh salmon, cubed
+    - Shredded cabbage and cucumber ribbons
+    - Edamame
+    - 3 tbsp mayonnaise (sauce)
+    - 1 tbsp sriracha (sauce)
+    - 1 tsp lime juice (sauce)
+  steps:
+    - Stir the sauce ingredients together until creamy.
+    - Assemble the bowl and spoon the sauce over the salmon.
+  source: https://www.feastingathome.com/poke-bowl/
+
+- name: Teriyaki Chicken Poke
+  cuisine: Poke bowl
+  ingredients:
+    - Brown rice
+    - Chicken breast, marinated in teriyaki sauce, grilled and sliced
+    - Red onion slivers and scallion rounds
+    - Edamame
+    - 3 tbsp teriyaki sauce, store-bought or homemade from soy sauce, mirin, sugar and cornstarch (sauce)
+  steps:
+    - Assemble the bowl.
+    - Warm the teriyaki sauce briefly, then pour it over the chicken and rice.
+  source: https://pokebowlny.com/poke-bowl-calories/
+
+- name: Tofu and Veggie Poke (vegan)
+  cuisine: Poke bowl
+  ingredients:
+    - Cauliflower rice
+    - Firm tofu, cubed and lightly pan-seared
+    - Diced cucumber and cherry tomato halves
+    - Seaweed salad
+    - 2 tbsp ponzu (citrus-soy sauce)
+  steps:
+    - Assemble the bowl and drizzle the ponzu over it.
+  source: https://pokebowlny.com/poke-bowl-calories/
+
+- name: Quick Chicken Poke (gluten-free)
+  cuisine: Poke bowl
+  ingredients:
+    - Brown rice
+    - Cooked chicken breast, chopped
+    - Shredded carrot and cucumber sticks
+    - Edamame
+    - 2 tbsp mayonnaise (sauce)
+    - 1 tbsp sriracha (sauce)
+    - 1 tsp water, to thin (sauce)
+  steps:
+    - Whisk the sauce ingredients until smooth.
+    - Assemble the bowl and dollop the sauce on top.
+  source: https://kaylacappiello.com/15-minute-homemade-poke-bowl-recipe-gluten-free/
+
+- name: Easy Shrimp Poke
+  cuisine: Poke bowl
+  ingredients:
+    - Cooked rice, white or brown
+    - Cooked shrimp, peeled and deveined
+    - Cucumber chunks, shredded carrot and slaw mix
+    - Edamame
+    - 3 tbsp mayonnaise (sauce)
+    - 1 tbsp sriracha (sauce)
+    - 1 tsp lime juice (sauce)
+  steps:
+    - Stir the sauce ingredients together until creamy.
+    - Assemble the bowl and add the sauce.
+  source: https://getonmyplate.com/shrimp-poke-bowl/
+
+- name: Shrimp Poke with Soy-Citrus Sauce
+  cuisine: Poke bowl
+  ingredients:
+    - White rice
+    - Cooked shrimp
+    - Cucumber slices and avocado cubes
+    - Seaweed salad, or more edamame
+    - ¼ cup soy sauce (sauce)
+    - ½ tbsp sesame oil (sauce)
+    - 1 tbsp lime juice (sauce)
+    - 1 tbsp lemon juice (sauce)
+    - 1 tsp rice vinegar (sauce)
+    - 1 tsp honey (sauce)
+    - Pinch of red pepper flakes (sauce)
+  steps:
+    - Whisk the sauce ingredients until combined.
+    - Assemble the bowl and pour the sauce over the shrimp.
+  source: https://hellofrozenbananas.com/easy-shrimp-poke-bowl/
+
+- name: Vegan Tofu Poke
+  cuisine: Poke bowl
+  ingredients:
+    - Brown rice
+    - Cubed tofu
+    - Shredded cabbage and avocado slices
+    - Edamame
+    - 2 tbsp soy sauce (sauce)
+    - 1 tbsp rice vinegar (sauce)
+    - 1 tsp sesame oil (sauce)
+    - 1 tsp honey (sauce)
+    - 1 tsp grated fresh ginger (sauce)
+  steps:
+    - Whisk the sauce ingredients until smooth.
+    - Assemble the bowl and drizzle the sauce over it.
+  source: https://www.feastingathome.com/poke-bowl/
+
+- name: Tuna Poke with Sriracha Mayo
+  cuisine: Poke bowl
+  ingredients:
+    - White rice
+    - Tuna, cubed
+    - Masago and scallions
+    - Seaweed salad
+    - 3 tbsp mayonnaise (sauce)
+    - 1 tbsp sriracha (sauce)
+    - 1 tsp lime juice (sauce)
+  steps:
+    - Stir the sauce ingredients together until creamy.
+    - Assemble the bowl and add the sauce.
+  source: https://www.chewoutloud.com/dyi-healthy-poke-bowls-with-sriracha-mayo/
+
+- name: Tabasco and Gochujang Cured-Salmon Poke
+  cuisine: Poke bowl
+  ingredients:
+    - Steamed rice
+    - Salmon cured in Tabasco, sesame oil and gochujang
+    - Avocado and red onion slices
+    - Seaweed or edamame (optional)
+  steps:
+    - Assemble the bowl. The curing marinade is already the sauce.
+  source: https://www.epicurious.com/recipes/food/views/tabasco-and-gochujang-cured-salmon-poke-bowl
+
+# ---------- Poke bowl sauces, listed but not drawn ----------
+
+- name: Classic Shoyu (Soy-Sesame) Sauce
+  cuisine: Poke bowl sauce
+  randomizer: false
+  ingredients:
+    - 3 tbsp soy sauce
+    - 1 tbsp toasted sesame oil
+    - 1 tbsp rice vinegar
+    - 1 tsp honey or maple syrup
+  steps:
+    - Whisk everything until the honey dissolves. Use as a marinade, or drizzle over fish and rice.
+  source: https://therecipecritic.com/poke-bowl-recipe/
+
+- name: Sesame-Ginger Dressing
+  cuisine: Poke bowl sauce
+  randomizer: false
+  ingredients:
+    - 3 tbsp soy sauce
+    - 1 tbsp rice vinegar
+    - 1 tsp sesame oil
+    - 1 tsp maple syrup
+    - 1 tsp freshly grated ginger
+  steps:
+    - Whisk until smooth. Let it sit for 5 minutes before pouring over your bowl.
+  source: https://www.aline-made.com/poke-sauce/
+
+- name: Spicy Mayo
+  cuisine: Poke bowl sauce
+  randomizer: false
+  ingredients:
+    - 3 tbsp mayonnaise
+    - 1 tbsp sriracha
+    - ½ tsp lime juice
+  steps:
+    - Stir until fully emulsified. Spoon over tuna or salmon.
+  source: https://www.hungryhuy.com/poke-sauce/
+
+- name: Ponzu-Style Citrus Sauce
+  cuisine: Poke bowl sauce
+  randomizer: false
+  ingredients:
+    - 3 tbsp soy sauce
+    - 1 tbsp fresh lime or lemon juice
+    - 1 tbsp rice vinegar
+  steps:
+    - Whisk together and strain out any pulp. Good on both seafood and tofu.
+  source: https://www.leroyseafood.com/en/tasty-seafood/inspiration/four-varieties-of-poke-sauce/
+
+- name: Miso-Sesame Shoyu
+  cuisine: Poke bowl sauce
+  randomizer: false
+  ingredients:
+    - 2 tbsp white miso paste
+    - 2 tbsp soy sauce
+    - 1 tbsp sesame oil
+    - 1 tbsp rice vinegar
+  steps:
+    - Whisk the miso with a splash of warm water, then blend in the rest.
+  source: https://www.sweetfin.com/blog/the-best-ingredients-you-need-for-your-poke-bowl
+
+- name: Yuzu-Kosho Sauce
+  cuisine: Poke bowl sauce
+  randomizer: false
+  ingredients:
+    - 1 tsp yuzu-kosho paste (citrus-chili)
+    - 3 tbsp soy sauce
+    - 1 tsp sesame oil
+  steps:
+    - Mix thoroughly. Goes well with salmon.
+  source: https://www.sweetfin.com/blog/the-best-ingredients-you-need-for-your-poke-bowl
+
+- name: Spicy Gochujang Blend
+  cuisine: Poke bowl sauce
+  randomizer: false
+  ingredients:
+    - 1 tbsp gochujang (Korean chili paste)
+    - 2 tbsp soy sauce
+    - 1 tsp sesame oil
+    - 1 tsp rice vinegar
+  steps:
+    - Stir until smooth.
+  source: https://www.leroyseafood.com/en/tasty-seafood/inspiration/four-varieties-of-poke-sauce/
+
+- name: Garlic-Lime Drizzle
+  cuisine: Poke bowl sauce
+  randomizer: false
+  ingredients:
+    - 2 tbsp soy sauce
+    - 1 tbsp lime juice
+    - 1 clove garlic, minced
+    - 1 tsp sesame oil
+  steps:
+    - Whisk until the garlic disperses. Especially nice on shrimp bowls.
+  source: https://www.wholekitchensink.com/easy-homemade-poke-sauce-recipe/
+
+- name: Wasabi-Mayo Fusion
+  cuisine: Poke bowl sauce
+  randomizer: false
+  ingredients:
+    - 3 tbsp mayonnaise
+    - 1 tsp wasabi paste
+    - ½ tsp soy sauce
+    - ½ tsp fresh lemon juice
+  steps:
+    - Blend until creamy. Goes well with tuna.
+  source: https://www.reddit.com/r/15minutefood/comments/ctyccd/hawaiian_poke_bowl_recipe_how_to_make_tasty_poke/
+
+- name: Pineapple Sweet-Sour Sauce
+  cuisine: Poke bowl sauce
+  randomizer: false
+  ingredients:
+    - 3 tbsp pineapple juice
+    - 1 tbsp rice vinegar
+    - 1 tbsp soy sauce
+    - 1 tsp sugar or honey
+  steps:
+    - Whisk until the sugar dissolves.
+  source: https://www.reddit.com/r/cookingforbeginners/comments/1efu9ai/poke_bowl_combos_and_sauce_ideas/

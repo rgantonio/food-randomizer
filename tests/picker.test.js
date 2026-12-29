@@ -2,7 +2,7 @@ import test from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { load } from "../vendor/js-yaml.js";
-import { LISTS, REEL_STOP, buildReel, findProblems, isLink, pick, sortByName } from "../picker.js";
+import { LISTS, REEL_STOP, buildReel, findProblems, forRandomizer, isLink, pick, sortByName } from "../picker.js";
 
 const items = (n) => Array.from({ length: n }, (_, i) => ({ name: `Item ${i}` }));
 
@@ -86,6 +86,17 @@ test("a recipe's source can be a link, plain text or missing", () => {
   for (const text of ["Mom's cookbook", "see https://example.com", "javascript:alert(1)", 12, undefined, null]) {
     assert.ok(!isLink(text));
   }
+});
+
+test("entries marked randomizer: false are never drawn", () => {
+  const yaml = "- name: Soup\n  cuisine: Thai\n- name: Sauce\n  cuisine: Thai\n  randomizer: false\n";
+  assert.deepEqual(findProblems(load(yaml), LISTS.out), []);
+  assert.deepEqual(forRandomizer(load(yaml)).map((item) => item.name), ["Soup"]);
+  assert.match(findProblems(load(yaml.replace("false", "no")), LISTS.out)[0], /true or false/);
+});
+
+test("a recipe can do without steps", () => {
+  assert.deepEqual(findProblems(load("- name: A\n  ingredients: [x]"), LISTS.cook), []);
 });
 
 test("mistakes in a list are explained", () => {
