@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="en" data-theme="menu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>What should we eat?</title>
+<meta name="description" content="Three random ideas for eating out or cooking at home.">
+<meta name="theme-color" content="#dcefdf">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="vendor/nunito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script type="module" src="app.js"></script>
+</head>
+<body data-theme="menu">
+
+<!-- The new page color spreads out on this layer. -->
+<div class="wash" id="wash"></div>
+
+<!-- Drawings used more than once. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="art-shop" viewBox="0 0 240 200">
+    <rect x="34" y="40" width="172" height="152" rx="8" fill="#fff7ee"/>
+    <rect x="26" y="28" width="188" height="18" rx="9" fill="#d98880"/>
+    <rect x="76" y="8" width="88" height="28" rx="14" fill="#fffdf9" stroke="#d98880" stroke-width="4"/>
+    <path d="M104 15v14M99 15v5a5 5 0 0 0 10 0v-5" fill="none" stroke="#b5625c" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M136 29V15c-6 2-6 9 0 9" fill="none" stroke="#b5625c" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="120" cy="22" r="4" fill="#f3b9b3"/>
+    <rect x="50" y="86" width="78" height="66" rx="6" fill="#fde9c4"/>
+    <path d="M89 86v66M50 118h78" stroke="#fff7ee" stroke-width="5"/>
+    <rect x="44" y="150" width="90" height="10" rx="5" fill="#e9a9a2"/>
+    <rect x="146" y="86" width="46" height="106" rx="6" fill="#c9756e"/>
+    <rect x="154" y="96" width="30" height="42" rx="4" fill="#fde9c4"/>
+    <circle cx="183" cy="150" r="3.4" fill="#fff7ee"/>
+    <path d="M28 50h184l10 24H18z" fill="#fffdf9"/>
+    <path d="M28 50h26l-5 24H18zM80 50h27l-1 24H77zM133 50h27l5 24h-29zM186 50h26l10 24h-29z" fill="#eda49d"/>
+    <path d="M18 74h31a15.5 13 0 0 1-31 0zM77 74h29a14.5 13 0 0 1-29 0zM136 74h29a14.5 13 0 0 1-29 0zM193 74h29a14.5 13 0 0 1-29 0z" fill="#eda49d"/>
+    <path d="M49 74h28a14 13 0 0 1-28 0zM106 74h30a15 13 0 0 1-30 0zM165 74h28a14 13 0 0 1-28 0z" fill="#fffdf9"/>
+    <path d="M52 150c-3-10 3-16 8-10 2-9 12-9 13 0 5-7 13-5 12 2 5-7 14-6 13 1 6-6 13-2 11 7z" fill="#a9cfae"/>
+    <circle cx="66" cy="143" r="3" fill="#f6c6c0"/><circle cx="92" cy="144" r="3" fill="#fffdf9"/>
+  </symbol>
+
+  <symbol id="art-pot" viewBox="0 0 240 200">
+    <rect x="30" y="172" width="180" height="20" rx="8" fill="#7f9fbe"/>
+    <circle cx="60" cy="182" r="4.5" fill="#e6f0f9"/><circle cx="180" cy="182" r="4.5" fill="#e6f0f9"/>
+    <path d="M84 172c0-8 6-8 6-14 6 4 8 8 6 14zM112 172c0-10 8-10 8-17 7 5 10 10 8 17zM142 172c0-8 6-8 6-14 6 4 8 8 6 14z" fill="#f7c58b"/>
+    <rect x="20" y="96" width="40" height="16" rx="8" fill="#6f93b6"/>
+    <rect x="180" y="96" width="40" height="16" rx="8" fill="#6f93b6"/>
+    <path d="M44 82h152v56a24 24 0 0 1-24 24H68a24 24 0 0 1-24-24z" fill="#9dc0e0"/>
+    <path d="M172 82h24v56a24 24 0 0 1-24 24h-12a24 24 0 0 0 12-24z" fill="#86add1"/>
+    <rect x="58" y="96" width="10" height="42" rx="5" fill="#c9dff1"/>
+    <rect x="36" y="74" width="168" height="14" rx="7" fill="#7ba3c8"/>
+  </symbol>
+
+  <symbol id="art-lid" viewBox="0 0 240 40">
+    <circle cx="120" cy="9" r="8" fill="#6f93b6"/>
+    <path d="M44 38c6-16 36-24 76-24s70 8 76 24z" fill="#b5d1ea"/>
+    <path d="M66 32c10-7 24-10 40-11" fill="none" stroke="#dcebf7" stroke-width="5" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<main>
+  <section id="menu" class="screen">
+    <h1>What should we eat?</h1>
+    <p class="lead">Choose one, and get three ideas to pick from.</p>
+    <div class="choices">
+      <button class="choice" type="button" data-kind="out" data-theme="out">
+        <svg viewBox="0 0 240 200" aria-hidden="true"><use href="#art-shop"/></svg>
+        <span>Eat out</span>
+      </button>
+      <button class="choice" type="button" data-kind="cook" data-theme="cook">
+        <svg viewBox="0 0 240 200" aria-hidden="true">
+          <g class="steam" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round">
+            <path d="M92 40c-9-9 9-15 0-26"/><path d="M120 36c-9-9 9-15 0-26"/><path d="M148 40c-9-9 9-15 0-26"/>
+          </g>
+          <use href="#art-pot"/>
+          <use class="lid" href="#art-lid" y="38" width="240" height="40"/>
+        </svg>
+        <span>Cook</span>
+      </button>
+    </div>
+  </section>
+
+  <section id="draw" class="screen" hidden>
+    <button class="back" id="back" type="button">
+      <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M12 4l-6 6 6 6"/></svg>Back
+    </button>
+    <h2 id="title" tabindex="-1"></h2>
+
+    <svg class="scene" id="scene-out" viewBox="0 0 640 230" aria-hidden="true">
+      <path d="M0 26Q160 74 320 30T640 26" fill="none" stroke="#c98f88" stroke-width="2.5"/>
+      <g class="lights" fill="#fbd892">
+        <circle cx="60" cy="47" r="7"/><circle cx="140" cy="60" r="7"/><circle cx="225" cy="56" r="7"/><circle cx="415" cy="14" r="7"/><circle cx="500" cy="14" r="7"/><circle cx="580" cy="25" r="7"/>
+      </g>
+      <ellipse cx="320" cy="214" rx="300" ry="12" fill="#efbdb7"/>
+      <use class="arrive" href="#art-shop" x="60" y="14" width="240" height="200"/>
+      <g class="arrive late">
+        <path d="M330 214v-58" stroke="#b5625c" stroke-width="5"/>
+        <circle cx="330" cy="136" r="26" fill="#a9cfae"/><circle cx="318" cy="150" r="17" fill="#97c19d"/><circle cx="343" cy="149" r="16" fill="#bbdcbf"/>
+        <path d="M314 192h32l-5 22h-22z" fill="#d98880"/>
+      </g>
+      <g class="arrive later">
+        <path d="M468 160v52M446 213h44" stroke="#a65a54" stroke-width="6" stroke-linecap="round"/>
+        <path d="M404 152h128l8 22q-8 8-16 0-8 8-16 0-8 8-16 0-8 8-16 0-8 8-16 0-8 8-16 0-8 8-16 0-8 8-16 0-6 6-16 0z" fill="#fffdf9"/>
+        <ellipse cx="468" cy="152" rx="64" ry="8" fill="#f3b9b3"/>
+        <path d="M388 128v84M388 176h26v36M548 128v84M548 176h-26v36" fill="none" stroke="#c9756e" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+        <ellipse cx="440" cy="149" rx="17" ry="4.5" fill="#fffdf9"/><ellipse cx="496" cy="149" rx="17" ry="4.5" fill="#fffdf9"/>
+        <rect x="464" y="126" width="8" height="24" rx="3" fill="#fffdf9"/>
+        <path class="flame" d="M468 108c6 8 6 16 0 17-6-1-6-9 0-17z" fill="#f7b267"/>
+      </g>
+    </svg>
+
+    <svg class="scene" id="scene-cook" viewBox="0 0 640 230" aria-hidden="true">
+      <rect x="20" y="206" width="600" height="14" rx="7" fill="#a9c7e2"/>
+      <g class="steam" fill="none" stroke="#fff" stroke-width="7" stroke-linecap="round">
+        <path d="M292 44c-9-9 9-15 0-26"/><path d="M320 38c-9-9 9-15 0-26"/><path d="M348 44c-9-9 9-15 0-26"/>
+      </g>
+      <g class="hop" style="--dx:172px;--delay:.45s">
+        <path d="M120 176l52-26c10-4 16 8 8 14l-46 28c-10 6-22-10-14-16z" fill="#f4b183"/>
+        <path d="M140 170l7 11M156 162l6 10" stroke="#de9563" stroke-width="3" stroke-linecap="round"/>
+        <path d="M178 150c0-12 6-18 12-20-1 6 0 10-2 14 5-4 11-5 16-3-4 6-12 12-22 14z" fill="#9ccaa2"/>
+      </g>
+      <g class="hop" style="--dx:92px;--delay:.7s">
+        <g transform="translate(-18)"><circle cx="232" cy="184" r="20" fill="#ee9f97"/><circle cx="225" cy="177" r="5" fill="#f8cfca"/>
+        <path d="M232 168l-10-5 8-1 2-6 3 6 8 0z" fill="#8fbf96"/></g>
+      </g>
+      <g class="hop" style="--dx:-104px;--delay:.55s">
+        <g transform="translate(26)"><path d="M424 206c-20 0-24-20-10-28 6-4 8-8 9-16h4c1 8 3 12 9 16 14 8 8 28-12 28z" fill="#fffdf9"/>
+        <path d="M425 178v26M415 186c-3 6-2 13 1 18M435 186c3 6 2 13-1 18" fill="none" stroke="#cfdcea" stroke-width="2.5" stroke-linecap="round"/></g>
+      </g>
+      <g class="hop" style="--dx:-190px;--delay:.8s">
+        <path d="M512 206v-22" stroke="#c4dcc7" stroke-width="13" stroke-linecap="round"/>
+        <circle cx="512" cy="168" r="17" fill="#93c39a"/><circle cx="496" cy="177" r="13" fill="#a7d1ad"/><circle cx="528" cy="177" r="13" fill="#82b58a"/>
+      </g>
+      <use class="arrive" href="#art-pot" x="200" y="16" width="240" height="200"/>
+      <use class="lid lid-scene" href="#art-lid" x="200" y="54" width="240" height="40"/>
+    </svg>
+
+    <div id="problem" class="problem" role="alert" hidden></div>
+
+    <div id="game">
+      <div class="machine" id="machine">
+        <div class="bulbs" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="reels" id="reels" aria-hidden="true"></div>
+        <div class="lever" aria-hidden="true"><i></i></div>
+      </div>
+      <button class="spin" id="spin" type="button"></button>
+      <p class="hint" id="hint"></p>
+      <div class="options" id="options"></div>
+      <p class="spoken" id="spoken" role="status"></p>
+    </div>
+  </section>
+
+  <noscript><p class="problem">This page needs JavaScript to pick your food.</p></noscript>
+</main>
+</body>
+</html>
